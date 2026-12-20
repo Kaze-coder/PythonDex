@@ -1,0 +1,1901 @@
+{
+  "01-setting-up": {
+    "slug": "01-setting-up",
+    "index": 0,
+    "title": "01. Setting Up",
+    "challengeNameWithoutIndex": "setting-up",
+    "chapterName": "hello-world",
+    "chapterDisplayName": "Hello World",
+    "chapterIndex": 0,
+    "xP": 10,
+    "filenames": [
+      "script.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "script.py",
+        "code": "# Write code below 💖\n\nprint('Hi')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/1-hello-world/01_setting_up.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "print\\s*\\(.*\\)",
+        "Wait, did you copy and paste the `print()` function in the code editor?"
+      ],
+      "2": [
+        "print\\s*\\(\\s*(['\"]).*\\1\\s*\\)",
+        "Did you include `'` single quotes inside the `print()` function?"
+      ],
+      "3": [
+        "print\\s*\\(\\s*(['\"]).+?\\1\\s*\\)",
+        "Hmmm did you print a message inside, like `'Hi'`?"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/curriculum%2FPython%2Fpython-exercise-1.mp4?alt=media&token=c33af4a8-75fd-4308-860a-5cd08a9557f1",
+    "markdown": "<PythonTypeWriter text=\"01. Setting Up\" />\n\n## Python\n\nWelcome to the first chapter of The Legend of Python! 🐍\n\nThe programming language we are learning is called **Python**, created by a developer named [Guido van Rossum](https://en.wikipedia.org/wiki/Guido_van_Rossum) in the early 90s.\n\n<ImageZoom src=\"https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/courses%2Fpython%2F1-snake.gif?alt=media&token=67176750-43e3-490f-acff-d18e6d9b1ed1\" style={{ width: \"40%\", height: \"auto\" }} />\n\nPython is designed to be easy to read, which makes it the perfect language for beginners.\n\nIt's also super versatile and used in the following areas:\n\n- 📊 Data analysis & visualization\n- 🤖 Artificial intelligence (AI)\n- 🧠 Machine learning (ML)\n- 🌐 Web developement\n- 🔒 Cybersecurity\n- ✨ And more!\n\nAll the code we write in this course will be in Python files, with the **.py** extension. And we write them inside a code editor.\n\nA **code editor** is a text editor where we can write and execute code.\n\nThere's a code editor on the right side, created just for you. 👉\n\nLet's give it a try!\n\n## Instructions\n\nCopy and paste this line of code on line 3:\n\n```py\nprint('Hi')\n```\n\nThen press the \"Run\" button and wait 1-2 seconds.\n\nThis should appear in the Terminal window if you did it correctly:\n\n```sh\nHi\n```\n\nYou are now ready for the journey ahead. (ﾉ ◕ ヮ ◕)ﾉ\\*:･ﾟ ✧\n\nPress the \"Submit answer\" button and then \"Next\" to continue.\n\nHappy coding!\n\n<Hint>\n  Remember to check the hints if you get stuck during the course. But for this exercise, you don't have to know what's going on with the code – just copy and paste it. 🫡\n</Hint>\n"
+  },
+  "02-hello-world": {
+    "slug": "02-hello-world",
+    "index": 1,
+    "title": "02. Hello World",
+    "challengeNameWithoutIndex": "hello-world",
+    "chapterName": "hello-world",
+    "chapterDisplayName": "Hello World",
+    "chapterIndex": 0,
+    "xP": 10,
+    "filenames": [
+      "hello_world.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "hello_world.py",
+        "code": "print('Hello World!')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/1-hello-world/02_hello_world.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "print\\s*\\(.*\\)",
+        "Wait, did you copy and paste the `print()` function in the code editor?"
+      ],
+      "2": [
+        "print\\s*\\(\\s*(['\"]).*\\1\\s*\\)",
+        "Did you include `'` single quotes or `\"` double quotes inside the `print()` function?"
+      ],
+      "3": [
+        "print\\s*\\(\\s*(['\"]).+?\\1\\s*\\)",
+        "Did you print a message inside, like `'Hello World!'`?"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/curriculum%2FPython%2Fpython-exercise-2.mp4?alt=media&token=f0c88a91-0b78-42dc-927f-d8ef30c1c4a4",
+    "markdown": "<PythonTypeWriter text=\"02. Hello World\" />\n\n## Print\n\nIn Python, the `print()` function tells a computer to \"talk.\" We're gonna use it _a lot_.\n\n<ImageZoom src=\"https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/courses%2Fpython%2F1-hello.gif?alt=media&token=95496fbe-ffd3-4cdb-9fd4-c635bb17b13d\" style={{ width: \"10%\" }} />\n\nThe message we want to display goes inside the parentheses, surrounded by quotes. They can be double quotes `\"` or single quotes `'`, but the opening and closing quotes must match.\n\nThis is an example of a `print()` function:\n\n```py\nprint('👋 Howdy')\n```\n\nIn the example above, we instructed our program to print a message. The resulting text that is printed to the screen is referred to as the **output**.\n\nThe output of this example program would be:\n\n```sh\n👋 Howdy\n```\n\n## Instructions\n\nLet’s use our editor to create a new **hello_world.py** program.\n\nOn a new line, use `print()` to output the message \"Hello World!\"\n\nAnd then run the program.\n\nWere you able to print \"Hello World!\" in the terminal?\n\n<Hint>\n\nDon't forget to include quotation marks, and make sure they match!\n\nFor example, this code will cause an error because the quotes don't match:\n\n```py\nprint('Hello World!\")\n```\n</Hint>\n"
+  },
+  "03-pattern": {
+    "slug": "03-pattern",
+    "index": 2,
+    "title": "03. Pattern",
+    "challengeNameWithoutIndex": "pattern",
+    "chapterName": "hello-world",
+    "chapterDisplayName": "Hello World",
+    "chapterIndex": 0,
+    "xP": 10,
+    "filenames": [
+      "pattern.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "pattern.py",
+        "code": "print('       1')\nprint('     2 3')\nprint('   4 5 6')\nprint('7 8 9 10')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/1-hello-world/03_pattern.py"
+    ],
+    "regexChecks": null,
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/curriculum%2FPython%2Fpython-exercise-3.mp4?alt=media&token=f730ed20-9664-4f29-9976-a0e7789d359d",
+    "markdown": "<PythonTypeWriter text=\"03. Pattern\" />\n\n## Line by Line\n\nPython is run one line at a time, from top to bottom.\n\nWe can output multiple messages by using multiple `print()` functions. For example, if we want to print out two simple greetings:\n\n```py\nprint('🌻 Morning Dharma!')\nprint('🙋🏽 Evening Sonny!')\n```\n\nThis will output:\n\n```sh\n🌻 Morning Dharma!\n🙋🏽 Evening Sonny!\n```\n\nNow let's use what we just learned to complete a special challenge! ⋆˙⟡\n\n## Instructions\n\nSuppose we want the output to look exactly like this pattern below:\n\n```sh\n       1\n     2 3\n   4 5 6\n7 8 9 10\n```\n\nHow can you do that?\n\nCreate a **pattern.py** program that prints this pattern exactly as shown.\n\nThis will likely take some trial and error, but give it a shot!\n\n<Hint>\n(ー_ーゞ &nbsp;It's a tricky one. Hmmm.\n<br />This is super hard to pull off using just one `print()` function, but what if you use _four_ `print()` functions?\n</Hint>\n"
+  },
+  "04-initials": {
+    "slug": "04-initials",
+    "index": 3,
+    "title": "04. Initials",
+    "challengeNameWithoutIndex": "initials",
+    "chapterName": "hello-world",
+    "chapterDisplayName": "Hello World",
+    "chapterIndex": 0,
+    "xP": 15,
+    "filenames": [
+      "initials.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "initials.py",
+        "code": "# Fun fact: My high school band Attica was signed to an indie record label. 🤘\n\nprint(' SSS   L    ')\nprint('S   S  L    ')\nprint('S      L    ')\nprint(' SSS   L    ')\nprint('    S  L    ')\nprint('S   S  L    ')\nprint(' SSS   LLLLL')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/1-hello-world/04_initials.py"
+    ],
+    "regexChecks": null,
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/curriculum%2FPython%2Fpython-exercise-4.mp4?alt=media&token=a9d9f963-abd4-4ab2-a3dc-3158ca41b4c3",
+    "markdown": "<PythonTypeWriter text=\"04. Initials\" />\n\n## Comments\n\nComments are very important in programming because they are used to document what our code does. They are also used to disable parts of the program.\n\nWhen the program is run, the comments are ignored.\n\nIn Python, we can create a comment using the `#` hashtag symbol:\n\n```py\n# Printing out a message \nprint('Hi')\n```\n\nOn the first line, we created a comment. As a result, everything to the right of the hashtag `#` is ignored. The program continues to the next line, and the output is simply:\n\n```sh\nHi\n```\n\nPython ignores everything after the `#` on that line. So when a comment is placed towards the end of a line like this:\n\n```py\nprint('Hi')   # I'm a comment, too!\n```\n\nHere, the output will still be \"Hi\" because any code before the comment on the same line is still executed.\n\n## Instructions\n\nCreate an **initials.py** program that displays your initials in [block letters](https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/courses%2Fpython%2F04-block-letters.png?alt=media&token=146db44b-fb46-4772-9a9c-a4ea56bfcfe4).\n\nFirst, start the program with a comment that says a fun fact about yourself.\n\nThen, create your block letters with your initials.\n\nFor example, Dua Lipa's initials are D and L. Her block letters would look like this:\n\n```sh\nDDDD   L\nD   D  L\nD   D  L\nD   D  L\nD   D  L\nD   D  L\nDDDD   LLLLL\n```\n\n<Hint>\nThis will likely need seven `print()` functions. One for each line.\n</Hint>\n"
+  },
+  "05-snail-mail": {
+    "slug": "05-snail-mail",
+    "index": 4,
+    "title": "05. Snail Mail",
+    "challengeNameWithoutIndex": "snail-mail",
+    "chapterName": "hello-world",
+    "chapterDisplayName": "Hello World",
+    "chapterIndex": 0,
+    "xP": 15,
+    "filenames": [
+      "letter.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "letter.py",
+        "code": "# Snail Mail 💌\n# Codédex\n\nprint('+---------------------------------------------------------------------------------+')\nprint('|                                                                                 |')\nprint('|                                                                 October 2025    |')\nprint('|                                                                 Brooklyn, NY    |')\nprint('|       Dear Self,                                                                |')\nprint('|                                                                                 |')\nprint('|       Does great art require suffering?                                         |')\nprint('|       Does great product demand capital?                                        |')\nprint('|       Did you find any truth at the end of the road?                            |')\nprint('|                                                                                 |')\nprint('|       Regardless, go build the learning platform you’ve always dreamed of —     |')\nprint('|       the one you wish existed when you first started.                          |')\nprint('|                                                                                 |')\nprint('|       Give more than you take.                                                  |')\nprint('|       Take only what you need.                                                  |')\nprint('|                                                                                 |')\nprint('|       And when things fall apart, get tf back up.                               |')\nprint('|                                                                                 |')\nprint('|       - Sonny                                                                   |')\nprint('|                                                                                 |')\nprint('|       P.S. Hope I made you proud. You got this, kiddo. 🤠                       |')\nprint('|                                                                                 |')\nprint('+---------------------------------------------------------------------------------+')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/1-hello-world/05_letter.py"
+    ],
+    "regexChecks": null,
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": "hello-world",
+    "badgeImage": "/images/badges/python/hello-world.png",
+    "badgeMessage": "Give yourself a big pat on the back and take a breather. Pre-game is over, the real fun stuff is just about to start. ◕‿↼)",
+    "badgeLink": "https://x.com/intent/post?text=I+just+earned+the+Earth+Badge+on+Codédex! 🌎 pic.twitter.com/OAcgkWaJjQ&hashtags=Python&hashtags=Codedex+@codedex_io",
+    "videoTutorial": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/curriculum%2FPython%2Fpython-exercise-5.mp4?alt=media&token=854188a7-6726-4452-b59a-7bd18c21bcc0",
+    "markdown": "<PythonTypeWriter text=\"05. Snail Mail\" />\n\n## Congrats!\n\n```py\n# OMG we're so proud of you! (╥﹏╥)\nprint('Congrats! You\\'ve made it to the end of chapter one! 🫶')\n```\n\nHere's a refresher on what we went over:\n\n- The `print()` function is used to output messages to the terminal.\n- Python code runs one line at a time, from top to bottom.\n- Comments are created using the `#` hashtag symbol.\n\nLet's try one more thing together!\n\n## Instructions\n\nIn **letter.py**, you will write a letter to your future self... in Python.\n\n<ImageZoom src=\"https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/courses%2Fpython%2F1-letter.gif?alt=media&token=0044dfe8-d975-446f-8470-12afff645f8e\" style={{ width: \"30%\", height: \"auto\" }} />\n\nThink about what you hope to achieve on this journey.\n\nUse `print()` to output:\n\n1.  Today's date.\n2.  How you are feeling right now.\n3.  What you want to accomplish by learning to code.\n4.  A message to your older, wiser, and _programmer_ self.\n5.  Your favorite emoji to spice things up!\n\nWhen it's done, take a screenshot and click the Twitter/X icon to post your letter!\n\nP.S. We'll return the letter when the time's right. 😊\n\n<TwitterShareButton link=\"https://x.com/intent/tweet?text=Snail+Mail+💌&hashtags=CodedexLetter+@codedex_io\" />\n\n<Hint>\n  To open the emoji picker:\n  - Mac: <kbd>⌃ control</kbd> + <kbd>⌘ command</kbd> + <kbd>space</kbd>\n  - Windows: <kbd>⊞</kbd> + <kbd>.</kbd>\n\nYou can find fellow learners' letters at [#CodedexLetter](https://x.com/search?q=codedexletter&src=typed_query&f=live).\n\n**Footnote:** The code block at the top of the page shows a `print()` function with a `\\` mysterious slash. The backslash is an “escape character”; when a single quote is “escaped” with a backslash `\\`, the computer knows it’s a single quote to be printed out and not a single quote that marks the end of the message!\n\n⋆｡‧˚ʚ💌ɞ˚‧｡⋆\n</Hint>\n"
+  },
+  "06-data-types": {
+    "slug": "06-data-types",
+    "index": 5,
+    "title": "06. Data Types",
+    "challengeNameWithoutIndex": "data-types",
+    "chapterName": "variables",
+    "chapterDisplayName": "Variables",
+    "chapterIndex": 1,
+    "xP": 15,
+    "filenames": [
+      "data_types.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [],
+    "solutionUrls": [],
+    "regexChecks": null,
+    "skipCodeEval": true,
+    "hasCodeEval": false,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/curriculum%2FPython%2Fpython-exercise-6.mp4?alt=media&token=109dfa46-9ee3-4f83-8e6b-77e800060c3b",
+    "markdown": "<PythonTypeWriter text=\"06. Data Types\" />\n\n## Variables\n\nIn programming, **variables** are used for storing data values. Each variable has a name and holds a value. Think of it like a box: slap on a label, and it can store stuff. 📦\n\n<ImageZoom src=\"https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/courses%2Fpython%2F2-variables.gif?alt=media&token=18ea2d8a-a2de-4082-8a15-b9f3ae8743ce\" style={{ width: \"35%\", height: \"auto\" }} />\n\nThe variable name can consist of letters, numbers, and `_` underscores.\n\nThese are all valid variable names and values:\n\n```py\nname = 'Erlich Bachman'\nuser_id = 16180339887\nprogress = 0.75\nxp = 60\nverified = True\n```\n\nThe `=` equal sign means assignment:\n\n-  We're assigning the string value `'Erlich Bachman'` to the variable `name`.\n-  We're assigning the number value `16180339887` to the variable `user_id`.\n-  We're assigning the number value `0.75` to the variable `progress`.\n-  We're assigning the number value `60` to the variable `xp`.\n-  We're assigning the truth value `True` to the variable `verified`.\n\nWe can also change the value of a variable or print it out:\n\n```py\nxp = 70\nxp = 80\n\nprint(xp)    # Output: 80\n```\n\nHere, we are assigning the number value `70` to the variable `xp`. Then, we are reassigning the number value `80` to the same variable. And printing it out.\n\n## Data Types\n\n### Integer\n\nAn integer, or `int`, is a whole number. It has no decimal point and can be positive, negative, or zero. If we were counting the number of people on the bus or the number of jellybeans in a jar, we would use an integer.\n\n```py\nyear = 2027\nage = 24\n```\n\n### Float\n\nA floating-point number, or a `float`, is a decimal number. It can be used to represent fractions or measurements. If we were measuring the length and width of a couch, calculating a test score percentage, or storing a baseball player’s batting average, we would use a `float` instead of an `int`.\n\n```py\npi = 3.14159\nmeal_cost = 12.99\n```\n\n### String\n\nA string, or `str`, stores text. Strings are wrapped in double quotes `\"` `\"` or single quotes `'` `'`.\n\n```py\nmessage = \"good nite! 🫣\"\nusername = '@snoopdogg'\n```\n\nWhen we did printing in the first chapter, we printed a string data type.\n\n### Boolean\n\nA Boolean, or `bool`, stores a value that can be either true or false. In Python, it's capitalized `True` or `False`. It's named after the British mathematician [George Boole](https://en.wikipedia.org/wiki/George_Boole) (1815-1864).\n\n```py\nlate_to_class = False\ncranky = True\n```\n\n**Note:** Python is case-sensitive, so `level` and `Level` are different variables.\n\n## Instructions\n\nNo instructions in this exercise! You got a freebie. 💫\n\nPress \"Submit answer\" and \"Next\", and go get 'em!\n\n<Hint>\nDon't worry if this is confusing right now, we will learn more in the next few exercises.\n\nIf you play around with creating variables, use `print()` to print them out:\n\n```py\nusername = '@sonny'\nlevel = 14\ncourse_progress = 0.92\npet_alive = True\n\nprint(username)\nprint(level)\nprint(course_progress)\nprint(pet_alive)\n```\n</Hint>\n"
+  },
+  "07-temperature": {
+    "slug": "07-temperature",
+    "index": 6,
+    "title": "07. Temperature",
+    "challengeNameWithoutIndex": "temperature",
+    "chapterName": "variables",
+    "chapterDisplayName": "Variables",
+    "chapterIndex": 1,
+    "xP": 15,
+    "filenames": [
+      "temperature.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "temperature.py",
+        "code": "# Temperature 🌡\n# Codédex\n\ntemp_f = 56\ntemp_c = (temp_f - 32) / 1.8\n\nprint(temp_c)"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/2-variables/07_temperature.py"
+    ],
+    "regexChecks": null,
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/curriculum%2FPython%2Fpython-exercise-7.mp4?alt=media&token=86a78ef0-57db-4910-8a8b-027cd8666e38",
+    "markdown": "<PythonTypeWriter text=\"07. Temperature\" />\n\n## Operators\n\nComputers are incredible at doing math calculations. Now that we have learned about variables, let's use them with arithmetic operators to calculate things! 🔢\n\nPython has the following arithmetic operators:\n\n-  `+` Addition\n-  `-` Subtraction\n-  `*` Multiplication\n-  `/` Division\n\n```py\nscore = 0           # score is 0\nscore = 4 + 3       # score is now 7\nscore = 4 - 3       # score is now 1\nscore = 4 * 3       # score is now 12\nscore = 4 / 3       # score is now 1.3333\n\nprint(score)        # Output: 1.3333\n```\n\nAnd take a look at this code that calculates a 20% tip by calculating the total and then multiplying by a float (decimal number):\n\n```py\npizza = 2.99\ncoke = 0.99\n\ntotal = pizza + coke\n\ntip = total * 0.2\n\nprint(tip) # Output: 0.796\n```\n\nAnother way to write this is using parentheses to calculate the total and the tip in one line:\n\n```py\ntip = (pizza + coke) * 0.2\n```\n\nIn Python, parentheses have the highest order of operations, just like [PEMDAS](https://en.wikipedia.org/wiki/Order_of_operations#:~:text=The%20acronym%20PEMDAS%2C%20which%20stands,Excuse%20My%20Dear%20Aunt%20Sally%22.).\n\nNow that we've learned about the basics of variables and operators, let's put them to use!\n\n## Instructions\n\nCreate a **temperature.py** program that converts a number from Fahrenheit (°F) to Celsius (°C).\n\nGoogle the current temperature of [Brooklyn, NY](https://www.google.com/search?hl=en&q=brooklyn%20temperature) (where Codédex is based) in °F.\n\nUse the following formula and write it out in Python:\n\n<br />\n\n$$\nCelsius = {(Fahrenheit - 32) \\over 1.8}\n$$\n\n<br />\n\nPrint out the converted temperature. 🌡️\n\n<Hint>\n  Don't forget to use the parentheses, the `-` subtraction operator, and the `/` division operator.\n</Hint>\n"
+  },
+  "08-bmi": {
+    "slug": "08-bmi",
+    "index": 7,
+    "title": "08. BMI",
+    "challengeNameWithoutIndex": "bmi",
+    "chapterName": "variables",
+    "chapterDisplayName": "Variables",
+    "chapterIndex": 1,
+    "xP": 15,
+    "filenames": [
+      "bmi.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "bmi.py",
+        "code": "# BMI 🏋️‍♀️\n# Codédex\n\nweight = 92.3\nheight = 1.86\n\nbmi = weight / (height**2)\n\nprint(bmi)"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/2-variables/08_bmi.py"
+    ],
+    "regexChecks": null,
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"08. BMI\" />\n\n## Modulo\n\nOne operator that can be tricky to understand is the modulo operator.\n\nThe `%` modulo operator doesn’t give you the result of a division – it gives you the _remainder_.\n\n```py\nscore = 5 % 3       # score is 2\nscore = 5 % 2       # score is now 1\nscore = 5 % 1       # score is now 0\n```\n\n- 5 divided by 3 is 1, with a remainder of 2.\n- 5 divided by 2 is 2, with a remainder of 1.\n- 5 divided by 1 is 5, with a remainder of 0.\n\nWe won’t use this right now, but we’ll come back to it later in the course.\n\n## Exponents\n\nPython can also perform exponentiation such as 2³ or 10².\n\nIn written math, we might see an exponent as a superscript number (like above), but typing superscripts isn't always easy on modern keyboards. Since exponentiation is super similar to multiplication, Python uses the notation `**`.\n\nSo `2 ** 3` is 2³ and `10 ** 2` is 10². \n\nHere are more examples:\n\n```py\nscore = 2 ** 2      # score is 4\nscore = 2 ** 3      # score is now 8\nscore = 2 ** 4      # score is now 16\n\nprint(score)        # Output: 16\n```\n\nLet's give it a try!\n\n## Instructions\n\nThe <a href=\"https://en.wikipedia.org/wiki/Body_mass_index\" target=\"_blank\">body mass index (BMI)</a> was created by a Belgian mathematician in the 1850s and is commonly used as a screening tool to categorize weight relative to height.\n\nThe formula is pretty simple: Take an individual's weight (mass) in kilograms and divide it by their height in meters, squared.\n\n<br />\n\n$$\nbmi = {mass \\over height²}\n$$\n\n<br />\n\nCreate a **bmi.py** program that calculates your own BMI.\n\n**Author's note:** Psst. BMI is an archaic and oversimplified way to measure personal health. It was created by a mathematician – not a doctor! 💡 \n\n<Hint>\n  You can calculate $height²$ using `height * height` or `height ** 2`. \n\nRemember to use parentheses when dividing: `mass / (height * height)`.\n</Hint>\n"
+  },
+  "09-pythagorean": {
+    "slug": "09-pythagorean",
+    "index": 8,
+    "title": "09. Pythagorean Theorem",
+    "challengeNameWithoutIndex": "pythagorean",
+    "chapterName": "variables",
+    "chapterDisplayName": "Variables",
+    "chapterIndex": 1,
+    "xP": 15,
+    "filenames": [
+      "hypotenuse.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "hypotenuse.py",
+        "code": "# Pythagorean Theorem 📐\n# Codédex\n\na = int(input(\"Enter a: \"))\nb = int(input(\"Enter b: \"))\n\nc = (a**2 + b**2) ** 0.5\n\nprint(c)\n"
+      },
+      {
+        "name": "solution_2.py",
+        "code": "# Quadratic Formula 🧮\n# Codédex\n\na = int(input(\"Enter a: \"))\nb = int(input(\"Enter b: \"))\nc = int(input(\"Enter c: \"))\n\nroot1 = (-b + (b*b - 4*a*c)**0.5) / (2*a)\nroot2 = (-b - (b*b - 4*a*c)**0.5) / (2*a)\n\nprint(root1)\nprint(root2)\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/2-variables/09_hypotenuse.py",
+      "https://github.com/codedex-io/python-101/blob/main/2-variables/09_quadratic.py"
+    ],
+    "regexChecks": null,
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"09. Pythagorean Theorem\" />\n\n## User Input\n\nThus far, we've only been outputting things to the user, making our programs one-sided and not that fun. Almost every popular website, mobile app, or video game nowadays has both input and output. \n\nSo how do we get input from the user?\n\nPython uses the `input()` function to get user input:\n\n```py\nusername = input('Enter your name: ')\n\nprint(username)\n```\n\nThe output will say \"Enter your name: \" and the user can type in something, hit <kbd>enter</kbd>, and whatever the user typed gets stored into the `username` variable.\n\nSo here, suppose the user typed in their name and pressed <kbd>enter</kbd>, it will output their name.\n\nThe whole process looks like this in the terminal:\n\n![Input Example](https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/courses%2Fpython%2F2-input.gif?alt=media&token=9161addf-d4e5-46bd-8ddd-7d9435f9e963)\n\nSo after the code runs, click into the Terminal, type a word, and press <kbd>enter</kbd>.\n\n## int()\n\nBy default, the user input is stored as a text string, which is okay for now.\n\nBut what about when we want to get a number from a user?\n\nIn that case, we would need to wrap an `int()` around the `input()` to convert the text string into a number:\n\n```py\nage = int(input('What is your age? '))\n\nprint(age)\n```\n\nNow when the user types 24 and presses <kbd>enter</kbd>, the `age` variable will be an integer 24, not a text string \"24\".\n\n## Instructions\n\nIf you slept through your geometry class, the [Pythagorean theorem](https://en.wikipedia.org/wiki/Pythagorean_theorem) describes the relationship between the three sides of a right triangle. It was named after the Greek philosopher Pythagoras, born around 570 BC.\n\nThe equation looks like:\n\n<br />\n\n$$\nc = \\sqrt{a^2 + b^2}\n$$\n\n<br />\n\n- The $a$ is the length of a short side.\n- The $b$ is the length of another short side.\n- The $c$ is the length of the hypotenuse.\n\nThe hypotenuse is the longest side of the right triangle.\n\nCreate a **hypotenuse.py** program that asks the user for two numbers, `a` and `b`, and then calculates the hypotenuse `c`. See the hint on how to do square root!\n\n**Bonus:** If you are looking for a harder challenge, try the [Quadratic formula](https://en.wikipedia.org/wiki/Quadratic_formula)!\n\n<Hint>\nMake sure to enter a number each time! Non-numbers will crash the program.\n\n  The output should look like:\n  <ImageZoom src=\"https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/courses%2Fpython%2F2-input-hint.gif?alt=media&token=abf73302-8957-41fb-839c-b1f44f489522\" alt=\"Quadratic code output\" />\n\n  Also, the square root of something is the same as raising it to the power of 0.5:\n\n$$\n\\sqrt{x} = x^{0.5}\n$$\n\nSo we can compute a square root with the `**` exponent operator, like `9 ** 0.5`.\n\n\nIn the context of the Pythagorean equation, we can rewrite it as:\n\n$$\nc = (a^2 + b^2) ^ {0.5}\n$$\n</Hint>\n"
+  },
+  "10-currency": {
+    "slug": "10-currency",
+    "index": 9,
+    "title": "10. Currency",
+    "challengeNameWithoutIndex": "currency",
+    "chapterName": "variables",
+    "chapterDisplayName": "Variables",
+    "chapterIndex": 1,
+    "xP": 20,
+    "filenames": [
+      "currency.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "currency.py",
+        "code": "# Currency 💵\n# Codédex\n\npesos = int(input('What do you have left in pesos? '))\nsoles = int(input('What do you have left in soles? '))\nreais = int(input('What do you have left in reais? '))\n\ntotal = pesos * 0.00025 + soles * 0.28 + reais * 0.21\n\nprint(total)\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/2-variables/10_currency.py"
+    ],
+    "regexChecks": null,
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": "variables",
+    "badgeImage": "/images/badges/python/variables.png",
+    "badgeMessage": "This badge proves that you have what it takes. It’s special, because you have assigned a value to it. ◕‿↼)",
+    "badgeLink": "https://twitter.com/intent/tweet?text=I+just+earned+the+Memory+Badge+on+Codédex! 🔢 pic.twitter.com/3tmH9Bi43W&hashtags=Python&hashtags=Codedex+@codedex_io",
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"10. Currency\" />\n\n## Congrats!\n\nWoohoo! You learned variables in Python! 🙌\n\nHere's a recap of everything we learned in this chapter:\n\n-  Data types: `int`, `float`, `str`, `bool`.\n-  Arithmetic operators: `+`, `-`, `*`, `/`.\n-  The `%` modulo finds the remainder.\n-  The `**` exponentiation raises a number to a power.\n-  The `input()` function is used to get user input.\n-  The `int()` function converts a value into an integer number.\n\nLet's put it all together now!\n\n## Instructions\n\nWe just got home from a fun trip to South America, specifically Colombia, Peru, and Brazil. There's some leftover cash in:\n\n-  🇨🇴 Colombian pesos\n-  🇵🇪 Peruvian soles\n-  🇧🇷 Brazilian reais\n\nCreate a **currency.py** program that asks the user for the amount they have in pesos, soles, and reais and calculates _the total_ in USD.\n\nMake sure to Google the current exchange rates for [pesos](https://www.google.com/search?q=colombian+peso+to+usd), [soles](https://www.google.com/search?q=peruvian+sol+to+usd), and [reais](https://www.google.com/search?q=brazilian+reais+to+usd)!\n\n<ImageZoom src=\"https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/courses%2Fpython%2F2-currency.gif?alt=media&token=6fbeff97-d8f8-4174-92ef-b853b594aac0\" style={{ width: \"40%\", height: \"auto\" }} />\n\nThe output should look something like this, but with different results:\n\n```output\nWhat do you have left in pesos? 5600\nWhat do you have left in soles? 105\nWhat do you have left in reais? 280\n413.0\n```\n\nThe sequence should be:\n\n![Currency code example](https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/courses%2Fpython%2F2-currency-output.gif?alt=media&token=6cc935f0-469c-415f-a136-19109d136c3a)\n\nCha-ching! Now you have the total in USD. 💰\n\nOnce you are done, post a screenshot of your code to Twitter by clicking the icon below, and then head over to <a href=\"https://twitter.com/search?q=%23CodedexCurrency&src=typed_query&f=live\" target=\"_blank\">#CodedexCurrency</a> and review another learner's work. Be supportive! :)\n\n<TwitterShareButton link=\"https://twitter.com/intent/tweet?text=Currency+💵&hashtags=CodedexCurrency+@codedex_io\" />\n\n<Hint>\n  First, ask the user to enter in three values and store each one in a seperate variable. Don't forget to wrap each `input()` in `int()` to convert the input into a number. \n\n  That's all the hints we can give you. The rest is up to you! You might need to go back and review some previous exercises if you get stuck.  \n\nWant to be more accurate? Cash amounts can include cents (like $12.50) and exchange rates are decimals. Try using `float()` instead of `int()`!\n\n  **Note:** Currency exchange rates fluctuate, so the final amount in USD may vary! 💱\n</Hint>\n"
+  },
+  "11-coin-flip": {
+    "slug": "11-coin-flip",
+    "index": 10,
+    "title": "11. Coin Flip",
+    "challengeNameWithoutIndex": "coin-flip",
+    "chapterName": "control-flow",
+    "chapterDisplayName": "Control Flow",
+    "chapterIndex": 2,
+    "xP": 10,
+    "filenames": [
+      "coin_flip.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "coin_flip.py",
+        "code": "# Coin Flip 🪙\n# Codédex\n\nimport random\n\nnum = random.randint(0, 1)\n             \nif num > 0.5: \n  print('Heads')\nelse:\n  print('Tails')  \n          \n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/3-control-flow/11_coin_flip.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "import\\s+random",
+        "Did you `import random` at the top of your file?"
+      ],
+      "2": [
+        "if\\s+.*:|else\\s*:",
+        "Did you write an `if` / `else` statement?"
+      ],
+      "3": [
+        "print\\s*\\(.*Heads.*\\)|print\\s*\\(.*Tails.*\\)",
+        "Make sure to `print('Heads')` or `print('Tails')`!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"11. Coin Flip\" />\n\n## Control Flow\n\nSo far, every line of Python we wrote ran unconditionally from top to bottom. With **control flow**, our programs can make decisions!\n\nBefore we dive into `if` / `else`, let's simulate a coin flip using the built-in `random` module:\n\n```py\nimport random\n\nnum = random.randint(0, 1)   # Generates a random number that's either 0 or 1\n\nif num > 0.5:\n  print('Heads')\nelse:\n  print('Tails')\n```\n\n- `import random` brings in Python's random number module.\n- `random.randint(0, 1)` returns either `0` or `1`.\n- `if` runs the indented block when the condition is `True`; `else` runs when it is `False`.\n\n## Instructions\n\nCreate a **coin_flip.py** program and simulate a coin toss:\n\n1. `import random` at the top.\n2. Generate a random number between `0` and `1` with `random.randint(0, 1)`.\n3. Use an `if` / `else` statement to print `'Heads'` if `num > 0.5` and `'Tails'` otherwise.\n\nRun it a few times to see both outcomes!\n\n<Hint>\nRemember that Python uses **indentation** (2 or 4 spaces) inside `if` and `else` blocks:\n\n```py\nimport random\n\nnum = random.randint(0, 1)\n\nif num > 0.5:\n  print('Heads')\nelse:\n  print('Tails')\n```\n</Hint>"
+  },
+  "12-grades": {
+    "slug": "12-grades",
+    "index": 11,
+    "title": "12. Grades",
+    "challengeNameWithoutIndex": "grades",
+    "chapterName": "control-flow",
+    "chapterDisplayName": "Control Flow",
+    "chapterIndex": 2,
+    "xP": 10,
+    "filenames": [
+      "grades.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "grades.py",
+        "code": "# Grades 💯\n# Codédex\n\ngrade = 58\n\nif grade >= 55:\n  print('You passed.')\nelse:\n  print('You failed.')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/3-control-flow/12_grades.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "grade\\s*=",
+        "Did you create a `grade` variable?"
+      ],
+      "2": [
+        "if\\s+grade\\s*>=\\s*55\\s*:",
+        "Check your condition: `if grade >= 55:`"
+      ],
+      "3": [
+        "else\\s*:",
+        "Did you include an `else:` branch?"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"12. Grades\" />\n\n## If / Else & Relational Operators\n\nIn Python, an `if` statement tests a condition using **relational operators**:\n\n| Operator | Meaning |\n| --- | --- |\n| `==` | equal to |\n| `!=` | not equal to |\n| `>` | greater than |\n| `<` | less than |\n| `>=` | greater than or equal to |\n| `<=` | less than or equal to |\n\n```py\nif grade > 60:\n  print('You passed!')\nelse:\n  print('You failed.')\n```\n\n## Instructions\n\nHoly guacamole, you just took a surprise Python quiz! Create a **grades.py** program that checks whether a grade passed or failed.\n\n1. Create a variable `grade` and assign it a number between `0` and `100`.\n2. Write an `if`/`else` statement for the following:\n   - If `grade` is greater than or equal to `55`, print `'You passed.'`\n   - Else, print `'You failed.'`\n\nTest your code by changing `grade` to a few different values!\n\n<Hint>\nUse `>=` for \"greater than or equal to\":\n\n```py\ngrade = 58\n\nif grade >= 55:\n  print('You passed.')\nelse:\n  print('You failed.')\n```\n</Hint>"
+  },
+  "13-ph-levels": {
+    "slug": "13-ph-levels",
+    "index": 12,
+    "title": "13. pH Levels",
+    "challengeNameWithoutIndex": "ph-levels",
+    "chapterName": "control-flow",
+    "chapterDisplayName": "Control Flow",
+    "chapterIndex": 2,
+    "xP": 15,
+    "filenames": [
+      "ph_levels.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "ph_levels.py",
+        "code": "# pH Levels 🧪\n# Codédex\n\nph = int(input('Enter a pH level (0-14): '))\n\nif ph > 7:\n  print('Basic')\nelif ph < 7:\n  print('Acidic')\nelse:\n  print('Neutral')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/3-control-flow/13_ph_levels.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "input\\s*\\(",
+        "Did you ask the user for input with `int(input(...))`?"
+      ],
+      "2": [
+        "elif\\s+",
+        "Did you use an `elif` branch between `if` and `else`?"
+      ],
+      "3": [
+        "Basic|Acidic|Neutral",
+        "Make sure to print `'Basic'`, `'Acidic'`, and `'Neutral'`."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"13. pH Levels\" />\n\n## Elif\n\nSometimes two choices aren't enough! You can chain one or more `elif` (short for *else if*) statements between `if` and `else`:\n\n```py\nif grade > 90:\n  print('A')\nelif grade > 80:\n  print('B')\nelif grade > 70:\n  print('C')\nelse:\n  print('Keep studying!')\n```\n\n## Instructions\n\nIn chemistry, **pH** is a scale used to specify the acidity or basicity of a liquid.\n\nCreate a **ph_levels.py** program that checks whether a pH level is basic, acidic, or neutral.\n\n1. Ask the user for a `ph` value between `0` and `14` using `int(input(...))`.\n2. Write an `if`, `elif`, `else` statement that:\n   - If `ph` is greater than `7`, outputs `'Basic'`.\n   - If `ph` is less than `7`, outputs `'Acidic'`.\n   - Otherwise, outputs `'Neutral'`.\n\n<Hint>\n```py\nph = int(input('Enter a pH level (0-14): '))\n\nif ph > 7:\n  print('Basic')\nelif ph < 7:\n  print('Acidic')\nelse:\n  print('Neutral')\n```\n</Hint>"
+  },
+  "14-magic-8-ball": {
+    "slug": "14-magic-8-ball",
+    "index": 13,
+    "title": "14. Magic 8 Ball",
+    "challengeNameWithoutIndex": "magic-8-ball",
+    "chapterName": "control-flow",
+    "chapterDisplayName": "Control Flow",
+    "chapterIndex": 2,
+    "xP": 15,
+    "filenames": [
+      "magic8.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "magic8.py",
+        "code": "# Magic 8 Ball 🎱\n# Codédex\n\nimport random\n\nquestion = input('Question:      ')\n\nrandom_number = random.randint(1, 9)\n\nif random_number == 1:\n  answer = 'Yes - definitely'\nelif random_number == 2:\n  answer = 'It is decidedly so'\nelif random_number == 3:\n  answer = 'Without a doubt'\nelif random_number == 4:\n  answer = 'Reply hazy, try again'\nelif random_number == 5:\n  answer = 'Ask again later'\nelif random_number == 6:\n  answer = 'Better not tell you now'\nelif random_number == 7:\n  answer = 'My sources say no'\nelif random_number == 8:\n  answer = 'Outlook not so good'\nelif random_number == 9:\n  answer = 'Very doubtful'\nelse:\n  answer = 'Error'\n  \nprint('Magic 8 Ball:  ' + answer)\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/3-control-flow/14_magic_8_ball.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "import\\s+random",
+        "Did you `import random`?"
+      ],
+      "2": [
+        "input\\s*\\(",
+        "Did you ask the user for a `question` using `input()`?"
+      ],
+      "3": [
+        "elif\\s+",
+        "Use `if`/`elif`/`else` for the 9 Magic 8 Ball responses."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"14. Magic 8 Ball\" />\n\n## Random Decisions\n\nThe **Magic 8 Ball** is a popular toy developed in the 1950s for fortune-telling or advice seeking.\n\nUsing `random.randint(1, 9)` together with `if` / `elif` / `else`, we can pick one of 9 classic responses at random!\n\n## Instructions\n\nCreate a **magic8.py** program that can respond to any Yes or No question with a different answer each time it executes:\n\n1. Ask the user for a `question` with `input('Question:      ')`.\n2. Generate a `random_number` between `1` and `9` using `random.randint(1, 9)`.\n3. Use `if` / `elif` / `else` to pick one of 9 Magic 8 Ball answers (e.g., `'Yes - definitely'`, `'It is decidedly so'`, `'Without a doubt'`, `'Reply hazy, try again'`, `'Ask again later'`, `'Better not tell you now'`, `'My sources say no'`, `'Outlook not so good'`, `'Very doubtful'`).\n4. Print the Magic 8 Ball's answer!\n\n<Hint>\nStart with `import random`, read the question with `input()`, then branch on `random_number == 1` through `random_number == 8` and an `else` for `9`.\n</Hint>"
+  },
+  "15-the-cyclone": {
+    "slug": "15-the-cyclone",
+    "index": 14,
+    "title": "15. The Cyclone",
+    "challengeNameWithoutIndex": "the-cyclone",
+    "chapterName": "control-flow",
+    "chapterDisplayName": "Control Flow",
+    "chapterIndex": 2,
+    "xP": 15,
+    "filenames": [
+      "the_cyclone.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "the_cyclone.py",
+        "code": "# The Cyclone 🎢\n# Codédex\n\nheight = int(input('What is your height (cm)? '))\ncredits = int(input('How many credits do you have? '))\n\nif height >= 137 and credits >= 10:\n  print(\"Enjoy the ride!\")\nelif height < 137 and credits >= 10:\n  print(\"You are not tall enough to ride.\")\nelif credits < 10 and height >= 137:\n  print(\"You don't have enough credits to ride.\")\nelse:\n  print(\"You are not tall enough for this ride, nor do you have enough credits.\")\n"
+      },
+      {
+        "name": "15_the_cyclone_2.py",
+        "code": "# The Cyclone 🎢\n# Codédex\n\nride_is_open = True\n\nheight = int(input('What is your height (cm)? '))\ncredits = int(input('How many credits do you have? '))\n\ntall_enough = height >= 137\nenough_credits = credits >= 10\n\nif ride_is_open and tall_enough and enough_credits:\n  print(\"Enjoy the ride!\")\nelif not tall_enough or not enough_credits:\n  print(\"You are either not tall enough to ride or you don't have enough credits.\")\nelse:\n  print(\"Sorry! The ride is currently closed!\")\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/3-control-flow/15_the_cyclone_1.py",
+      "https://github.com/codedex-io/python-101/blob/main/3-control-flow/15_the_cyclone_2.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "height\\s*=\\s*int\\s*\\(\\s*input",
+        "Ask for `height` as an integer using `int(input(...))`."
+      ],
+      "2": [
+        "credits\\s*=\\s*int\\s*\\(\\s*input",
+        "Ask for `credits` as an integer using `int(input(...))`."
+      ],
+      "3": [
+        "\\band\\b|\\bor\\b|\\bnot\\b",
+        "Use logical operators (`and`, `or`, `not`) to combine conditions!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"15. The Cyclone\" />\n\n## Logical Operators\n\n**Logical operators** (also known as Boolean operators) combine two or more conditions:\n\n- `and` returns `True` if **both** conditions are `True`.\n- `or` returns `True` if **at least one** condition is `True`.\n- `not` reverses a Boolean value (`True` becomes `False` and vice versa).\n\n```py\nif hunger > 4 and anger > 1:\n  print('Hangry')\n```\n\n## Instructions\n\nSince 1927, \"The Cyclone\" roller coaster has delighted visitors at Coney Island (Brooklyn, NY). They're now installing a new entry system that only lets people ride if they are **at least 137 cm tall** and have **at least 10 credits**.\n\nCreate a **the_cyclone.py** program that asks the user for their `height` (cm) and `credits`, then uses `if` / `elif` / `else` with logical operators:\n\n1. If `height >= 137` and `credits >= 10`, print `\"Enjoy the ride!\"`\n2. Else if `height < 137` and `credits >= 10`, print `\"You are not tall enough to ride.\"`\n3. Else if `credits < 10` and `height >= 137`, print `\"You don't have enough credits to ride.\"`\n4. Else, print `\"You are not tall enough for this ride, nor do you have enough credits.\"`\n\n<Hint>\nCombine comparisons using `and`:\n```py\nif height >= 137 and credits >= 10:\n  print(\"Enjoy the ride!\")\nelif height < 137 and credits >= 10:\n  print(\"You are not tall enough to ride.\")\nelif credits < 10 and height >= 137:\n  print(\"You don't have enough credits to ride.\")\nelse:\n  print(\"You are not tall enough for this ride, nor do you have enough credits.\")\n```\n</Hint>"
+  },
+  "16-sorting-hat": {
+    "slug": "16-sorting-hat",
+    "index": 15,
+    "title": "16. Sorting Hat",
+    "challengeNameWithoutIndex": "sorting-hat",
+    "chapterName": "control-flow",
+    "chapterDisplayName": "Control Flow",
+    "chapterIndex": 2,
+    "xP": 15,
+    "filenames": [
+      "sorting_hat.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "sorting_hat.py",
+        "code": "# Sorting Hat 🧙‍♂️\n# Codédex\n\ngryffindor = 0\nhufflepuff = 0\nravenclaw = 0\nslytherin = 0\n\nprint('===============')\nprint('The Sorting Hat')\nprint('===============')\n\n# ~~~~~~~~~~~~~~~ Question 1 ~~~~~~~~~~~~~~~\n\nprint('Q1) Do you like Dawn or Dusk?')\n\nprint('  1) Dawn')\nprint('  2) Dusk')\n\nanswer = int(input('Enter answer (1-2): '))\n\nif answer == 1:\n  gryffindor = gryffindor + 1\n  ravenclaw = ravenclaw + 1\nelif answer == 2:\n  hufflepuff = hufflepuff + 1\n  slytherin = slytherin + 1\nelse:\n  print('Wrong input.')\n\n# ~~~~~~~~~~~~~~~ Question 2 ~~~~~~~~~~~~~~~\n\nprint(\"\\nQ2) When I'm dead, I want people to remember me as:\")\n\nprint('  1) The Good')\nprint('  2) The Great')\nprint('  3) The Wise')\nprint('  4) The Bold')\n\nanswer = int(input('Enter your answer (1-4): '))\n\nif answer == 1:\n  hufflepuff = hufflepuff + 2\nelif answer == 2:\n  slytherin = slytherin + 2\nelif answer == 3:\n  ravenclaw = ravenclaw + 2\nelif answer == 4:\n  gryffindor = gryffindor + 2\nelse:\n  print('Wrong input.')\n\n# ~~~~~~~~~~~~~~~ Question 3 ~~~~~~~~~~~~~~~\n\nprint('\\nQ3) Which kind of instrument most pleases your ear?')\n\nprint('  1) The violin')\nprint('  2) The trumpet')\nprint('  3) The piano')\nprint('  4) The drum')\n\nanswer = int(input('Enter your answer (1-4): '))\n\nif answer == 1:\n  slytherin = slytherin + 4\nelif answer == 2:\n  hufflepuff = hufflepuff + 4\nelif answer == 3:\n  ravenclaw = ravenclaw + 4\nelif answer == 4:\n  gryffindor = gryffindor + 4\nelse:\n  print('Wrong input.')\n  \nprint(gryffindor)\nprint(ravenclaw)\nprint(hufflepuff)\nprint(slytherin)\n\n# Bonus\n\nif gryffindor >= ravenclaw and gryffindor >= hufflepuff and gryffindor >= slytherin:\n  print('🦁 Gryffindor!')\nelif ravenclaw >= hufflepuff and ravenclaw >= slytherin:\n  print('🦅 Ravenclaw!')\nelif hufflepuff >= slytherin:\n  print('🦡 Hufflepuff!')\nelse:\n  print('🐍 Slytherin!')\n"
+      },
+      {
+        "name": "16_sorting_hat_2.py",
+        "code": "# Sorting Hat 🧙‍♂️\n# Codédex\n\ngryffindor = 0\nhufflepuff = 0\nravenclaw = 0\nslytherin = 0\n\nprint('===============')\nprint('The Sorting Hat')\nprint('===============')\n\n# ~~~~~~~~~~~~~~~ Question 1 ~~~~~~~~~~~~~~~\n\nprint('Q1) Do you like Dawn or Dusk?')\n\nprint('  1) Dawn')\nprint('  2) Dusk')\n\nanswer = int(input('Enter answer (1-2): '))\n\nif answer == 1:\n  gryffindor += 1\n  ravenclaw += 1\nelif answer == 2:\n  hufflepuff += 1\n  slytherin +=1\nelse:\n  print('Wrong input.')\n\n# ~~~~~~~~~~~~~~~ Question 2 ~~~~~~~~~~~~~~~\n\nprint(\"\\nQ2) When I'm dead, I want people to remember me as:\")\n\nprint('  1) The Good')\nprint('  2) The Great')\nprint('  3) The Wise')\nprint('  4) The Bold')\n\nanswer = int(input('Enter your answer (1-4): '))\n\nif answer == 1:\n  hufflepuff += 2\nelif answer == 2:\n  slytherin += 2\nelif answer == 3:\n  ravenclaw += 2\nelif answer == 4:\n  gryffindor += 2\nelse:\n  print('Wrong input.')\n\n# ~~~~~~~~~~~~~~~ Question 3 ~~~~~~~~~~~~~~~\n\nprint('\\nQ3) Which kind of instrument most pleases your ear?')\n\nprint('  1) The violin')\nprint('  2) The trumpet')\nprint('  3) The piano')\nprint('  4) The drum')\n\nanswer = int(input('Enter your answer (1-4): '))\n\nif answer == 1:\n  slytherin += 4\nelif answer == 2:\n  hufflepuff += 4\nelif answer == 3:\n  ravenclaw +=4\nelif answer == 4:\n  gryffindor += 4\nelse:\n  print('Wrong input.')\n  \nprint(gryffindor)\nprint(ravenclaw)\nprint(hufflepuff)\nprint(slytherin)\n\n# Bonus\n\nmost_points = max(gryffindor, ravenclaw, hufflepuff, slytherin)   # We'll learn about the max() function in Chapter 6\n\nif gryffindor == most_points:\n  print('🦁 Gryffindor!')\nelif ravenclaw == most_points:\n  print('🦅 Ravenclaw!')\nelif hufflepuff == most_points:\n  print('🦡 Hufflepuff!')\nelse:\n  print('🐍 Slytherin!')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/3-control-flow/16_sorting_hat_1.py",
+      "https://github.com/codedex-io/python-101/blob/main/3-control-flow/16_sorting_hat_2.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "gryffindor",
+        "Track scores for `gryffindor`, `ravenclaw`, `hufflepuff`, and `slytherin`."
+      ],
+      "2": [
+        "input\\s*\\(",
+        "Use `int(input(...))` for the three Sorting Hat questions."
+      ],
+      "3": [
+        "if\\s+.*:",
+        "Use `if` / `elif` / `else` to add points and announce the winning house."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": "control-flow",
+    "badgeImage": "/images/badges/python/control-flow.png",
+    "badgeMessage": "You mastered Control Flow! Your programs can now make decisions on their own with if, elif, and else.",
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"16. Sorting Hat\" />\n\n## Putting Control Flow Together\n\nCongrats on making it to the end of the Control Flow chapter! Let's review:\n\n- `if`, `elif`, and `else` let your program branch based on conditions.\n- Relational operators (`==`, `!=`, `>`, `<`, `>=`, `<=`) compare values.\n- Logical operators (`and`, `or`, `not`) combine multiple conditions.\n\n## Instructions\n\nThe **Sorting Hat** is a magical talking hat at Hogwarts School of Witchcraft and Wizardry.\n\nCreate a **sorting_hat.py** program that asks the user 3 questions and keeps track of points for each house (`gryffindor`, `ravenclaw`, `hufflepuff`, `slytherin`):\n\n- **Q1)** Do you like Dawn or Dusk? (1 = Dawn → Gryffindor +1, Ravenclaw +1; 2 = Dusk → Hufflepuff +1, Slytherin +1)\n- **Q2)** When I'm dead, I want people to remember me as: (1 = The Good → Hufflepuff +2; 2 = The Great → Slytherin +2; 3 = The Wise → Ravenclaw +2; 4 = The Bold → Gryffindor +2)\n- **Q3)** Which kind of instrument most pleases your ear? (1 = The violin → Slytherin +4; 2 = The trumpet → Hufflepuff +4; 3 = The piano → Ravenclaw +4; 4 = The drum → Gryffindor +4)\n\nPrint the scores (or the house with the highest score) at the end!\n\n<Hint>\nInitialize all four house variables to `0` at the top, update them with `+=` after each `int(input(...))`, then compare the final totals to print the house with the most points!\n</Hint>"
+  },
+  "17-enter-pin": {
+    "slug": "17-enter-pin",
+    "index": 16,
+    "title": "17. Enter PIN",
+    "challengeNameWithoutIndex": "enter-pin",
+    "chapterName": "loops",
+    "chapterDisplayName": "Loops",
+    "chapterIndex": 3,
+    "xP": 10,
+    "filenames": [
+      "enter_pin.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "enter_pin.py",
+        "code": "# Enter PIN 🏦\n# Codédex\n\nprint('=== BANK OF CODéDEX ===')  \n\npin = int(input('Enter your PIN: '))\n\nwhile pin != 1234:\n  pin = int(input('Incorrect PIN. Enter your PIN again: '))\n\nif pin == 1234:\n  print('PIN accepted!')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/4-loops/17_enter_pin.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "while\\s+.*:",
+        "Did you use a `while` loop?"
+      ],
+      "2": [
+        "input\\s*\\(",
+        "Prompt the user for their PIN with `int(input(...))`."
+      ],
+      "3": [
+        "1234",
+        "Check if the PIN equals `1234`!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"17. Enter PIN\" />\n\n## While Loops\n\nA **loop** is a control flow statement that repeats a block of code multiple times.\n\nA `while` loop keeps repeating **as long as** a condition stays `True`:\n\n```py\ncoffee = 0\n\nwhile coffee < 1:\n  print('tired')\n  coffee += 1\n```\n\nWait — if the condition never becomes `False`, you get an **infinite loop**! Always make sure the condition can change inside the loop.\n\n## Instructions\n\nBefore we dive deeper into loops, let's build an ATM PIN prompt in **enter_pin.py**:\n\n1. Print `'=== BANK OF CODéDEX ==='`.\n2. Ask the user for their PIN using `pin = int(input('Enter your PIN: '))`.\n3. Write a `while pin != 1234:` loop that keeps asking `pin = int(input('Incorrect PIN. Enter your PIN again: '))`.\n4. When `pin == 1234`, print `'PIN accepted!'`.\n\n<Hint>\n```py\nprint('=== BANK OF CODéDEX ===')\n\npin = int(input('Enter your PIN: '))\n\nwhile pin != 1234:\n  pin = int(input('Incorrect PIN. Enter your PIN again: '))\n\nif pin == 1234:\n  print('PIN accepted!')\n```\n</Hint>"
+  },
+  "18-guess-number": {
+    "slug": "18-guess-number",
+    "index": 17,
+    "title": "18. Guess Number",
+    "challengeNameWithoutIndex": "guess-number",
+    "chapterName": "loops",
+    "chapterDisplayName": "Loops",
+    "chapterIndex": 3,
+    "xP": 15,
+    "filenames": [
+      "guess.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "guess.py",
+        "code": "# Guess Number 🔢\n# Codédex\n\nguess = 0\ntries = 0\n\nwhile guess != 6 and tries < 5:\n  guess = int(input('Guess number: '))\n  tries = tries + 1\n\nif guess != 6:\n  print('You ran out of tries.')\nelse:\n  print('You got it!')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/4-loops/18_guess_number.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "while\\s+.*:",
+        "Use a `while` loop to repeat guesses."
+      ],
+      "2": [
+        "guess",
+        "Track the user's `guess` and number of `tries`."
+      ],
+      "3": [
+        "tries",
+        "Limit the loop using a `tries` counter (e.g. `while guess != 6 and tries < 5:`)."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"18. Guess Number\" />\n\n## While Loop Conditions\n\nYou can combine multiple conditions in a `while` loop just like in an `if` statement!\n\nFor example, we can stop a guessing game either when the user guesses the secret number **or** when they run out of tries:\n\n```py\nwhile guess != 6 and tries < 5:\n  guess = int(input('Guess number: '))\n  tries = tries + 1\n```\n\n## Instructions\n\nCreate a **guess.py** program where the user tries to guess the secret number `6`, with a maximum of `5` tries:\n\n1. Initialize `guess = 0` and `tries = 0`.\n2. Loop `while guess != 6 and tries < 5:` and ask for `guess = int(input('Guess number: '))`, incrementing `tries`.\n3. After the loop, if `guess != 6`, print `'You ran out of tries.'`, else print `'You got it!'`.\n\n<Hint>\n```py\nguess = 0\ntries = 0\n\nwhile guess != 6 and tries < 5:\n  guess = int(input('Guess number: '))\n  tries += 1\n\nif guess != 6:\n  print('You ran out of tries.')\nelse:\n  print('You got it!')\n```\n</Hint>"
+  },
+  "19-detention": {
+    "slug": "19-detention",
+    "index": 18,
+    "title": "19. Detention",
+    "challengeNameWithoutIndex": "detention",
+    "chapterName": "loops",
+    "chapterDisplayName": "Loops",
+    "chapterIndex": 3,
+    "xP": 15,
+    "filenames": [
+      "detention.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "detention.py",
+        "code": "# Detention 🧑‍🏫\n# Codédex\n\nfor x in range(100):\n  print('I will not throw airplanes in class')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/4-loops/19_detention.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "for\\s+\\w+\\s+in\\s+range\\s*\\(",
+        "Use a `for` loop with `range()`."
+      ],
+      "2": [
+        "range\\s*\\(\\s*100",
+        "Loop 100 times using `range(100)`!"
+      ],
+      "3": [
+        "print\\s*\\(",
+        "Print the detention message inside the loop."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"19. Detention\" />\n\n## For Loops & range()\n\nWhen you know **how many times** you want to loop, a `for` loop with `range()` is cleaner than a `while` loop:\n\n```py\nfor i in range(5):\n  print(i)\n```\n\n`range(n)` generates numbers from `0` up to `n - 1`. So `range(5)` loops 5 times (`0, 1, 2, 3, 4`).\n\n## Instructions\n\nSuppose you got detention and the teacher wants you to write `\"I will not throw airplanes in class\"` on the chalkboard **100 times**.\n\nCreate a **detention.py** program using a `for` loop and `range(100)` to print that message 100 times!\n\n<Hint>\n```py\nfor x in range(100):\n  print('I will not throw airplanes in class')\n```\n</Hint>"
+  },
+  "20-99-bottles": {
+    "slug": "20-99-bottles",
+    "index": 19,
+    "title": "20. 99 Bottles",
+    "challengeNameWithoutIndex": "99-bottles",
+    "chapterName": "loops",
+    "chapterDisplayName": "Loops",
+    "chapterIndex": 3,
+    "xP": 15,
+    "filenames": [
+      "99_bottles.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "99_bottles.py",
+        "code": "# 99 Bottles 🍻\n# Codédex\n\nfor i in range(99, 0, -1):\n  print(f'{i} bottles of beer on the wall')\n  print(f'{i} bottles of beer')\n  print('Take one down, pass it around')\n  print(f'{i-1} bottles of beer on the wall')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/4-loops/20_99_bottles.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "for\\s+\\w+\\s+in\\s+range\\s*\\(",
+        "Use a `for` loop with `range()`."
+      ],
+      "2": [
+        "99\\s*,\\s*0\\s*,\\s*-1",
+        "Count down from 99 to 1 using `range(99, 0, -1)`!"
+      ],
+      "3": [
+        "f['\"]",
+        "Try using string interpolation (f-strings) like `f'{i} bottles of beer on the wall'`."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"20. 99 Bottles\" />\n\n## String Interpolation (f-strings)\n\n**String interpolation** lets you embed variables directly inside a string using `f'...'` and curly braces `{}`:\n\n```py\nfor i in range(5):\n  print(f'The square of {i} is {i*i}')\n```\n\nAnd `range(start, stop, step)` can count backwards when `step` is negative, e.g. `range(99, 0, -1)`!\n\n## Instructions\n\n\"99 Bottles of Beer\" is an old song that annoying kids sing on road trips to pass the time.\n\nCreate a **99_bottles.py** program and use a `for` loop and a `range()` function to print out all the verses of \"99 Bottles of Beer\":\n\n```\n99 bottles of beer on the wall\n99 bottles of beer\nTake one down, pass it around\n98 bottles of beer on the wall\n...\n```\n\n<Hint>\n```py\nfor i in range(99, 0, -1):\n  print(f'{i} bottles of beer on the wall')\n  print(f'{i} bottles of beer')\n  print('Take one down, pass it around')\n  print(f'{i-1} bottles of beer on the wall')\n```\n</Hint>"
+  },
+  "21-fizz-buzz": {
+    "slug": "21-fizz-buzz",
+    "index": 20,
+    "title": "21. Fizz Buzz",
+    "challengeNameWithoutIndex": "fizz-buzz",
+    "chapterName": "loops",
+    "chapterDisplayName": "Loops",
+    "chapterIndex": 3,
+    "xP": 20,
+    "filenames": [
+      "fizz_buzz.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "fizz_buzz.py",
+        "code": "# Fizz Buzz 🐝\n# Codédex\n\nfor num in range(1, 101):\n  if num % 3 == 0 and num % 5 == 0:\n    print('FizzBuzz')\n  elif num % 3 == 0:\n    print('Fizz')\n  elif num % 5 == 0:\n    print('Buzz')\n  else:\n    print(num)\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/4-loops/21_fizz_buzz.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "for\\s+\\w+\\s+in\\s+range\\s*\\(",
+        "Use a `for` loop from 1 to 100 (`range(1, 101)`)."
+      ],
+      "2": [
+        "%\\s*3|%\\s*5",
+        "Use the modulo operator `%` to check divisibility by 3 and 5."
+      ],
+      "3": [
+        "FizzBuzz",
+        "Make sure to check divisibility by both 3 and 5 (`FizzBuzz`) first!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": "loops",
+    "badgeImage": "/images/badges/python/loops.png",
+    "badgeMessage": "Loop legend! You can now repeat actions cleanly with while and for loops.",
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"21. Fizz Buzz\" />\n\n## Fizz Buzz\n\n**Fizz Buzz** is a classic children's word game and a favorite coding interview question!\n\n## Instructions\n\nCreate a **fizz_buzz.py** program that outputs numbers from `1` to `100`:\n\n- For multiples of `3`, print `'Fizz'` instead of the number.\n- For multiples of `5`, print `'Buzz'` instead of the number.\n- For multiples of **both** `3` and `5`, print `'FizzBuzz'`.\n- Otherwise, print the number itself.\n\n<Hint>\nCheck `num % 3 == 0 and num % 5 == 0` **first**, before `num % 3 == 0` and `num % 5 == 0`:\n\n```py\nfor num in range(1, 101):\n  if num % 3 == 0 and num % 5 == 0:\n    print('FizzBuzz')\n  elif num % 3 == 0:\n    print('Fizz')\n  elif num % 5 == 0:\n    print('Buzz')\n  else:\n    print(num)\n```\n</Hint>"
+  },
+  "22-grocery": {
+    "slug": "22-grocery",
+    "index": 21,
+    "title": "22. Grocery",
+    "challengeNameWithoutIndex": "grocery",
+    "chapterName": "lists",
+    "chapterDisplayName": "Lists",
+    "chapterIndex": 4,
+    "xP": 10,
+    "filenames": [
+      "grocery.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "grocery.py",
+        "code": "# Grocery List 🛒\n# Codédex\n\ngrocery = ['🥚 Eggs', \n           '🥑 Avocados', \n           '🍪 Cookies', \n           '🌶 Hot Pepper Jam', \n           '🫐 Blueberries', \n           '🥦 Broccoli']\n\nprint(grocery)\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/5-lists/22_grocery.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "\\[.*\\]",
+        "Create a Python list using square brackets `[` and `]`."
+      ],
+      "2": [
+        "print\\s*\\(",
+        "Print out your `grocery` list!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"22. Grocery\" />\n\n## Lists\n\n**Lists** store multiple items in a single variable. A list is created inside square brackets `[` `]` with items separated by commas:\n\n```py\ntemp = [86, 85, 83, 81, 80, 79, 82]\n```\n\nLists can store integers, floats, strings, Booleans, or even a mix of types!\n\n## Instructions\n\nCreate a **grocery.py** program with a `grocery` list containing the following items:\n\n- `'🥚 Eggs'`\n- `'🥑 Avocados'`\n- `'🍪 Cookies'`\n- `'🌶 Hot Pepper Jam'`\n- `'🫐 Blueberries'`\n- `'🥦 Broccoli'`\n\nPrint out `grocery` to make sure it works!\n\n<Hint>\n```py\ngrocery = ['🥚 Eggs', '🥑 Avocados', '🍪 Cookies', '🌶 Hot Pepper Jam', '🫐 Blueberries', '🥦 Broccoli']\nprint(grocery)\n```\n</Hint>"
+  },
+  "23-to-do": {
+    "slug": "23-to-do",
+    "index": 22,
+    "title": "23. To-Do",
+    "challengeNameWithoutIndex": "to-do",
+    "chapterName": "lists",
+    "chapterDisplayName": "Lists",
+    "chapterIndex": 4,
+    "xP": 15,
+    "filenames": [
+      "todo.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "todo.py",
+        "code": "# To-Do List ✅\n# Codédex\n\ntodo = ['🏦 Get quarters.', \n        '🧺 Do laundry.',\n        '🌳 Take a walk.',\n        '💈 Get a haircut.',\n        '🍵 Make some tea.',\n        '💻 Complete Lists chapter.',\n        '💖 Call mom.',\n        '📺 Watch My Hero Academia.']\n\nprint(todo[0])\nprint(todo[1])\nprint(todo[2 : 5])\nprint(todo[9]) # IndexError\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/5-lists/23_todo.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "\\[.*\\]",
+        "Create a `todo` list with square brackets."
+      ],
+      "2": [
+        "\\[0\\]|\\[1\\]",
+        "Access individual items by index (`todo[0]`, `todo[1]`)."
+      ],
+      "3": [
+        "\\[\\s*2\\s*:\\s*5\\s*\\]",
+        "Use list slicing `todo[2:5]` to print items at index 2, 3, and 4!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"23. To-Do\" />\n\n## Index & Slicing\n\nEach item in a list has an **index** starting from `0`!\n\n```py\nvowels = ['a', 'e', 'i', 'o', 'u']\nprint(vowels[0])     # 'a'\nprint(vowels[-1])    # 'u' (negative index counts from the end)\nprint(vowels[1:4])   # ['e', 'i', 'o'] (slicing: start inclusive, end exclusive)\n```\n\n## Instructions\n\nCreate a **todo.py** program that defines a `todo` list with 8 tasks (e.g. `'🏦 Get quarters.'`, `'🧺 Do laundry.'`, etc.), then:\n\n1. Print the first item (`todo[0]`) and the second item (`todo[1]`).\n2. Use **slicing** to print the 3rd, 4th, and 5th items (`todo[2:5]`).\n3. Notice what happens if you try to access an index that doesn't exist (like `todo[9]`) — Python raises an `IndexError`! (Try or comment it out so your script finishes cleanly.)\n\n<Hint>\n```py\ntodo = ['🏦 Get quarters.', '🧺 Do laundry.', '🌳 Take a walk.', '💈 Get a haircut.', '🍵 Make some tea.', '💻 Complete Lists chapter.', '💖 Call mom.', '📺 Watch My Hero Academia.']\n\nprint(todo[0])\nprint(todo[1])\nprint(todo[2:5])\n```\n</Hint>"
+  },
+  "24-inventory": {
+    "slug": "24-inventory",
+    "index": 23,
+    "title": "24. Inventory",
+    "challengeNameWithoutIndex": "inventory",
+    "chapterName": "lists",
+    "chapterDisplayName": "Lists",
+    "chapterIndex": 4,
+    "xP": 15,
+    "filenames": [
+      "inventory.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "inventory.py",
+        "code": "# Inventory 📦\n# Codédex\n\nlego_parts = [8980, 7323, 5343, 82700, 92232, 1203, 7319, 8903, 2328, 1279, 679, 589]\n\nprint(min(lego_parts))\nprint(max(lego_parts))\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/5-lists/24_inventory.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "lego_parts\\s*=\\s*\\[",
+        "Define the `lego_parts` list."
+      ],
+      "2": [
+        "min\\s*\\(",
+        "Find the minimum value with `min(lego_parts)`."
+      ],
+      "3": [
+        "max\\s*\\(",
+        "Find the maximum value with `max(lego_parts)`."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"24. Inventory\" />\n\n## Built-in List Functions\n\nPython comes with handy built-in functions that work directly on lists:\n\n- `len(list)` returns the number of items in a list.\n- `max(list)` returns the largest value.\n- `min(list)` returns the smallest value.\n\n## Instructions\n\nSuppose the holidays are around the corner, and the North Pole elves need your help matching LEGO parts inventory.\n\nCreate an **inventory.py** program with:\n\n```py\nlego_parts = [8980, 7323, 5343, 82700, 92232, 1203, 7319, 8903, 2328, 1279, 679, 589]\n```\n\n1. Print the smallest quantity using `min()`.\n2. Print the largest quantity using `max()`.\n\n<Hint>\n```py\nprint(min(lego_parts))\nprint(max(lego_parts))\n```\n</Hint>"
+  },
+  "25-reading-list": {
+    "slug": "25-reading-list",
+    "index": 24,
+    "title": "25. Reading List",
+    "challengeNameWithoutIndex": "reading-list",
+    "chapterName": "lists",
+    "chapterDisplayName": "Lists",
+    "chapterIndex": 4,
+    "xP": 15,
+    "filenames": [
+      "reading_list.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "reading_list.py",
+        "code": "# Reading List 📚\n# Codédex\n\nbooks = ['Harry Potter',\n         '1984',\n         'The Fault in Our Stars',\n         'The Mom Test',\n         'Life in Code']\n\nprint(books)\n\nbooks.append('Pachinko')\nbooks.remove('The Fault in Our Stars')\nbooks.pop(1)\n\nprint(books)\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/5-lists/25_reading_list.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "\\.append\\s*\\(",
+        "Use `.append('Pachinko')` to add a book to the list."
+      ],
+      "2": [
+        "\\.remove\\s*\\(",
+        "Use `.remove('The Fault in Our Stars')` to remove a book."
+      ],
+      "3": [
+        "\\.pop\\s*\\(",
+        "Use `.pop(1)` to remove the book at index 1."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"25. Reading List\" />\n\n## List Methods\n\nLists also have built-in **methods** that modify the list in place:\n\n- `.append(item)` adds an item to the end of the list.\n- `.insert(index, item)` inserts an item at a specific index.\n- `.remove(item)` removes the first matching item by value.\n- `.pop(index)` removes (and returns) the item at a given index.\n\n## Instructions\n\nLet's start a book club by making a list of popular books! Create a **reading_list.py** program with:\n\n```py\nbooks = ['Harry Potter', '1984', 'The Fault in Our Stars', 'The Mom Test', 'Life in Code']\n```\n\n1. Use `.append()` to add `'Pachinko'` to the list.\n2. Use `.remove()` to remove `'The Fault in Our Stars'`.\n3. Use `.pop()` to remove `'1984'` at index `1`.\n4. Print the updated `books` list!\n\n<Hint>\n```py\nbooks.append('Pachinko')\nbooks.remove('The Fault in Our Stars')\nbooks.pop(1)\nprint(books)\n```\n</Hint>"
+  },
+  "26-mixtape": {
+    "slug": "26-mixtape",
+    "index": 25,
+    "title": "26. Mixtape",
+    "challengeNameWithoutIndex": "mixtape",
+    "chapterName": "lists",
+    "chapterDisplayName": "Lists",
+    "chapterIndex": 4,
+    "xP": 15,
+    "filenames": [
+      "mixtape.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "mixtape.py",
+        "code": "# Mixtape: Classical Relaxation Theme 💿\n# Codédex\n\nplaylist = ['Johannes Brahms - Symphony No.1 in C Minor, Op. 68', \n            'Erik Satie - Gymnopédie No.1', \n            'Tchaikovsky - 1812 Overture',\n            'Edvard Grieg - In the Hall of the Mountain King',\n            'Ludwig van Beethoven - Moonlight Sonata', \n            'Antonio Vivaldi - The Four Seasons']\n\nfor song in playlist:\n  print(song)\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/5-lists/26_mixtape.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "playlist\\s*=\\s*\\[",
+        "Define your `playlist` list."
+      ],
+      "2": [
+        "for\\s+\\w+\\s+in\\s+",
+        "Iterate over your `playlist` with a `for` loop!"
+      ],
+      "3": [
+        "print\\s*\\(",
+        "Print each song inside the loop."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"26. Mixtape\" />\n\n## Iterating Over a List\n\nYou can loop through every element in a list directly with `for ... in ...`:\n\n```py\nsnowfall = [0.3, 0.0, 0.0, 1.2, 3.9, 2.2, 0.8]\n\nfor i in snowfall:\n  print(i)\n```\n\nOr loop with indices using `range(len(snowfall))`.\n\n## Instructions\n\nBack in the good ol' days, a **mixtape** is a compilation of music, a playlist, recorded onto a cassette tape or a CD.\n\nCreate a **mixtape.py** program with a `playlist` list of your favorite songs, then loop over the list with a `for` loop and print each song!\n\n<Hint>\n```py\nplaylist = [\n  'Johannes Brahms - Symphony No.1 in C Minor, Op. 68',\n  'Erik Satie - Gymnopédie No.1',\n  'Tchaikovsky - 1812 Overture'\n]\n\nfor song in playlist:\n  print(song)\n```\n</Hint>"
+  },
+  "27-bucket-list": {
+    "slug": "27-bucket-list",
+    "index": 26,
+    "title": "27. Bucket List",
+    "challengeNameWithoutIndex": "bucket-list",
+    "chapterName": "lists",
+    "chapterDisplayName": "Lists",
+    "chapterIndex": 4,
+    "xP": 15,
+    "filenames": [
+      "bucket_list.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "bucket_list.py",
+        "code": "# Bucket List 🪣\n# Codédex\n\nthings_to_do = [\n  '⛰️ Try out mountain biking.',\n  '🚐 Visit all 50 states.',\n  '🏄 Learn how to surf.',\n  '📝 Publish a short story.',\n  '🏃 Run a 10k marathon.',\n  '🗣️ Learn Spanish.'\n]\n\nfor thing in things_to_do:\n  print(thing)\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/5-lists/27_bucket_list.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "things_to_do\\s*=\\s*\\[",
+        "Create a `things_to_do` list of your bucket list items."
+      ],
+      "2": [
+        "for\\s+.*in\\s+.*:",
+        "Loop through `things_to_do` and print each item."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": "lists",
+    "badgeImage": "/images/badges/python/lists.png",
+    "badgeMessage": "Congrats on conquering Lists! Storing, slicing, and iterating collections is yours.",
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"27. Bucket List\" />\n\n## Lists Review\n\nCongratulations on completing the Lists chapter! Here's what we learned:\n\n- Creating lists with `[...]`\n- Indexing (`list[0]`) and slicing (`list[1:4]`)\n- List functions (`len()`, `min()`, `max()`) and methods (`.append()`, `.insert()`, `.remove()`, `.pop()`)\n- Iterating over lists with `for` loops\n\n## Instructions\n\nA **bucket list** is a number of experiences or achievements that a person hopes to have or accomplish during their lifetime.\n\nCreate a **bucket_list.py** program with a `things_to_do` list containing things you want to do in your lifetime, and print each item using a `for` loop!\n\n<Hint>\n```py\nthings_to_do = [\n  '⛰️ Try out mountain biking.',\n  '🚐 Visit all 50 states.',\n  '🏄 Learn how to surf.',\n  '📝 Publish a short story.'\n]\n\nfor thing in things_to_do:\n  print(thing)\n```\n</Hint>"
+  },
+  "28-dry": {
+    "slug": "28-dry",
+    "index": 27,
+    "title": "28. D.R.Y.",
+    "challengeNameWithoutIndex": "dry",
+    "chapterName": "functions",
+    "chapterDisplayName": "Functions",
+    "chapterIndex": 5,
+    "xP": 10,
+    "filenames": [
+      "dry.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "dry.py",
+        "code": "# D.R.Y. 🧩\n# Codédex\n\n# This function calculates the maximum of two numbers a and b\nprint(max(3, 5))\n\n# This function calculates the minimum of two numbers a and b\nprint(min(-1, 7))\n\n# This function calculates a to the power b\nprint(pow(2, 6))\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/6-functions/28_dry.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "print\\s*\\(",
+        "Call some built-in Python functions and print their results."
+      ],
+      "2": [
+        "max|min|len|pow|abs|round|sorted|sum|type",
+        "Try using built-in functions like `max()`, `min()`, `pow()`, or `len()`!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"28. D.R.Y.\" />\n\n## Don't Repeat Yourself\n\nIn programming, **D.R.Y.** stands for **Don't Repeat Yourself**. Functions let us package reusable logic into a single named block.\n\nPython already comes with 60+ built-in functions like `print()`, `input()`, `len()`, `min()`, `max()`, `pow()`, `abs()`, and `round()`.\n\n## Instructions\n\nCreate a **dry.py** program and try out at least 3 different built-in Python functions (such as `max()`, `min()`, `pow()`, `len()`, or `abs()`), printing their outputs with comments explaining what each one does!\n\n<Hint>\n```py\nprint(max(3, 5))\nprint(min(-1, 7))\nprint(pow(2, 6))\n```\n</Hint>"
+  },
+  "29-fortune-cookie": {
+    "slug": "29-fortune-cookie",
+    "index": 28,
+    "title": "29. Fortune Cookie",
+    "challengeNameWithoutIndex": "fortune-cookie",
+    "chapterName": "functions",
+    "chapterDisplayName": "Functions",
+    "chapterIndex": 5,
+    "xP": 15,
+    "filenames": [
+      "fortune_cookie.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "fortune_cookie.py",
+        "code": "# Fortune Cookie 🥠\n# Codédex\n\nimport random\n\noptions = [\n  'Don’t pursue happiness – create it.',\n  'All things are difficult before they are easy.',\n  'The early bird gets the worm, but the second mouse gets the cheese.',\n  'If you eat something and nobody sees you eat it, it has no calories.',\n  'Someone in your life needs a letter from you.',\n  'Don’t just think. Act!',\n  'Your heart will skip a beat.',\n  'The fortune you search for is in another cookie.',\n  'Help! I’m being held prisoner in a Chinese bakery!'\n]\n\ndef fortune():\n  random_fortune = random.randint(0, len(options) - 1)\n  print(options[random_fortune])\n\nfortune()\nfortune()\nfortune()"
+      },
+      {
+        "name": "29_fortune_cookie_2.py",
+        "code": "# Fortune Cookie 🥠\n# Codédex\n\nimport random\n\noptions = [\n  'Don’t pursue happiness – create it.',\n  'All things are difficult before they are easy.',\n  'The early bird gets the worm, but the second mouse gets the cheese.',\n  'If you eat something and nobody sees you eat it, it has no calories.',\n  'Someone in your life needs a letter from you.',\n  'Don’t just think. Act!',\n  'Your heart will skip a beat.',\n  'The fortune you search for is in another cookie.',\n  'Help! I’m being held prisoner in a Chinese bakery!'\n]\n\ndef fortune():\n  random_fortune = random.randint(0, len(options) - 1)\n\n  if random_fortune == 0:\n    option = options[0]\n  elif random_fortune == 1:\n    option = options[1]\n  elif random_fortune == 2:\n    option = options[2]\n  elif random_fortune == 3:\n    option = options[3]\n  elif random_fortune == 4:\n    option = options[4]\n  elif random_fortune == 5:\n    option = options[5]\n  elif random_fortune == 6:\n    option = options[6]\n  elif random_fortune == 7:\n    option = options[7]\n  elif random_fortune == 8:\n    option = options[8]\n  else:\n    option = 'Error'\n\n  print(option)\n\nfortune()\nfortune()\nfortune()\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/6-functions/29_fortune_cookie_1.py",
+      "https://github.com/codedex-io/python-101/blob/main/6-functions/29_fortune_cookie_2.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "def\\s+fortune\\s*\\(\\s*\\)\\s*:",
+        "Define a function named `fortune()` using `def fortune():`."
+      ],
+      "2": [
+        "fortune\\s*\\(\\s*\\)",
+        "Remember to call `fortune()` at the bottom so it runs!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"29. Fortune Cookie\" />\n\n## Defining a Function\n\nYou define your own function with the `def` keyword, a name, parentheses `()`, and a colon `:`:\n\n```py\ndef say_hello():\n  print('Howdy!')\n  print('How are you?')\n\nsay_hello()\n```\n\nDefining a function doesn't run it — you have to **call** it with `say_hello()`.\n\n## Instructions\n\n**Fortune Cookie** is a small cookie wafer with a piece of paper inside, called a \"fortune\", which is usually a Chinese phrase with translation and a list of lucky numbers.\n\nCreate a **fortune_cookie.py** program that:\n\n1. Imports `random`.\n2. Defines a function `fortune()` that prints out a random fortune from at least 5 options.\n3. Calls `fortune()` three times!\n\n<Hint>\n```py\nimport random\n\noptions = [\n  'Don’t pursue happiness – create it.',\n  'All things are difficult before they are easy.',\n  'The early bird gets the worm, but the second mouse gets the cheese.',\n  'Don’t just think. Act!',\n  'Your heart will skip a beat.'\n]\n\ndef fortune():\n  random_fortune = random.randint(0, len(options) - 1)\n  print(options[random_fortune])\n\nfortune()\nfortune()\nfortune()\n```\n</Hint>"
+  },
+  "30-mars-orbiter": {
+    "slug": "30-mars-orbiter",
+    "index": 29,
+    "title": "30. Mars Orbiter",
+    "challengeNameWithoutIndex": "mars-orbiter",
+    "chapterName": "functions",
+    "chapterDisplayName": "Functions",
+    "chapterIndex": 5,
+    "xP": 15,
+    "filenames": [
+      "rocket.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "rocket.py",
+        "code": "# Mars Orbiter 🚀\n# Codédex\n\ndef distance_to_miles(distance):\n    miles = distance / 1.609\n    print(miles)\n\ndistance_to_miles(10000)\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/6-functions/30_rocket.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "def\\s+distance_to_miles\\s*\\(\\s*distance\\s*\\)\\s*:",
+        "Define `def distance_to_miles(distance):`."
+      ],
+      "2": [
+        "1\\.609",
+        "Divide `distance` by `1.609` to convert kilometers to miles."
+      ],
+      "3": [
+        "distance_to_miles\\s*\\(",
+        "Call `distance_to_miles(10000)`!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"30. Mars Orbiter\" />\n\n## Parameters & Arguments\n\nFunctions become way more useful when they accept **parameters** (inputs inside the parentheses):\n\n```py\ndef happy_birthday(name):\n  print('Happy birthday to you')\n  print(f'Happy birthday dear {name}!')\n\nhappy_birthday('Lillian')\n```\n\n## Instructions\n\nIn September 1999, NASA lost the Mars Climate Orbiter after a metric/imperial unit mix-up! Let's make sure that doesn't happen again.\n\nCreate a **rocket.py** program:\n\n1. Define a function `distance_to_miles(distance)` that converts `distance` from kilometers to miles (`distance / 1.609`) and prints the result.\n2. Call `distance_to_miles(10000)`.\n\n<Hint>\n```py\ndef distance_to_miles(distance):\n  miles = distance / 1.609\n  print(miles)\n\ndistance_to_miles(10000)\n```\n</Hint>"
+  },
+  "31-calculator": {
+    "slug": "31-calculator",
+    "index": 30,
+    "title": "31. Calculator",
+    "challengeNameWithoutIndex": "calculator",
+    "chapterName": "functions",
+    "chapterDisplayName": "Functions",
+    "chapterIndex": 5,
+    "xP": 15,
+    "filenames": [
+      "calculator.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "calculator.py",
+        "code": "# Calculator 🔢\n# Codédex\n\ndef add(a, b):\n  return a + b\n\ndef subtract(a, b):\n  return a - b\n\ndef multiply(a, b):\n  return a * b\n\ndef divide(a, b):\n  return a / b\n\ndef exp(a, b):\n  return a ** b\n\nprint(add(3, 5))\nprint(subtract(7, 2))\nprint(multiply(4, 8))\nprint(divide(9, 3))\nprint(exp(2, 3))\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/6-functions/31_calculator.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "def\\s+add\\s*\\(",
+        "Define `add(a, b)`."
+      ],
+      "2": [
+        "def\\s+subtract\\s*\\(",
+        "Define `subtract(a, b)`."
+      ],
+      "3": [
+        "return\\s+",
+        "Use the `return` keyword inside each function instead of `print()`!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"31. Calculator\" />\n\n## Return Values\n\nInstead of printing inside a function, the `return` keyword sends a value back to the caller so it can be stored in a variable or reused:\n\n```py\ndef add(x, y):\n  answer = x + y\n  return answer\n\ntotal = add(3, 4)   # 7\n```\n\n## Instructions\n\nLet's build a **calculator.py** program with five functions that each take two parameters `a` and `b` and `return` the result:\n\n1. `add(a, b)` → `a + b`\n2. `subtract(a, b)` → `a - b`\n3. `multiply(a, b)` → `a * b`\n4. `divide(a, b)` → `a / b`\n5. `exp(a, b)` → `a ** b`\n\nTest all five functions by printing their return values!\n\n<Hint>\n```py\ndef add(a, b):\n  return a + b\n\ndef subtract(a, b):\n  return a - b\n\ndef multiply(a, b):\n  return a * b\n\ndef divide(a, b):\n  return a / b\n\ndef exp(a, b):\n  return a ** b\n\nprint(add(3, 5))\n```\n</Hint>"
+  },
+  "32-stonks": {
+    "slug": "32-stonks",
+    "index": 31,
+    "title": "32. Stonks",
+    "challengeNameWithoutIndex": "stonks",
+    "chapterName": "functions",
+    "chapterDisplayName": "Functions",
+    "chapterIndex": 5,
+    "xP": 15,
+    "filenames": [
+      "stock_analysis.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "stock_analysis.py",
+        "code": "# Stonks 📈\n# Codédex\n\nstock_prices = [34.68, 36.09, 34.94, 33.97, 34.68, 35.82, 43.41, 44.29, 44.65, 53.56, 49.85, 48.71, 48.71, 49.94, 48.53, 47.03, 46.59, 48.62, 44.21, 47.21]\n\ndef price_at(i):\n  return stock_prices[i-1]\n\ndef max_price(a, b):\n  mx = 0\n  for i in range(a, b + 1):\n    mx = max(mx, price_at(i))\n  return mx\n\ndef min_price(a, b):\n  mn = price_at(a)\n  for i in range(a, b + 1):\n    mn = min(mn, price_at(i))\n  return mn\n\nprint(max_price(1, 15))\nprint(min_price(5, 10))\nprint(price_at(3))\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/6-functions/32_stonks.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "stock_prices\\s*=\\s*\\[",
+        "Include the `stock_prices` list."
+      ],
+      "2": [
+        "def\\s+price_at\\s*\\(",
+        "Define `price_at(x)`."
+      ],
+      "3": [
+        "def\\s+max_price\\s*\\(|def\\s+min_price\\s*\\(",
+        "Define `max_price(a, b)` and `min_price(a, b)`."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"32. Stonks\" />\n\n## Scope\n\nVariables created inside a function have **local scope** — they only exist inside that function. Variables created outside functions have **global scope**.\n\n## Instructions\n\nLet's analyze 20 days of Codédex stock prices in **stock_analysis.py**!\n\n```py\nstock_prices = [34.68, 36.09, 34.94, 33.97, 34.68, 35.82, 43.41, 44.29, 44.65, 53.56, 49.85, 48.71, 48.71, 49.94, 48.53, 47.03, 46.59, 48.62, 44.21, 47.21]\n```\n\nImplement three functions:\n1. `price_at(x)` that returns the price on day `x` (1-indexed, so `stock_prices[x - 1]`).\n2. `max_price(a, b)` that returns the maximum price between day `a` and day `b`.\n3. `min_price(a, b)` that returns the minimum price between day `a` and day `b`.\n\nPrint the results to test them!\n\n<Hint>\nYou can slice `stock_prices[a - 1 : b]` and pass it to `max()` or `min()`, or loop from `a` to `b + 1`!\n</Hint>"
+  },
+  "33-drive-thru": {
+    "slug": "33-drive-thru",
+    "index": 32,
+    "title": "33. Drive-Thru",
+    "challengeNameWithoutIndex": "drive-thru",
+    "chapterName": "functions",
+    "chapterDisplayName": "Functions",
+    "chapterIndex": 5,
+    "xP": 15,
+    "filenames": [
+      "drive_thru.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "drive_thru.py",
+        "code": "# Drive-Thru 🚙\n# Codédex\n\ndef get_item(x):\n  if x == 1:\n    return '🍔 Cheeseburger'\n  elif x == 2:\n    return '🍟 Fries'\n  elif x == 3:\n    return '🥤 Soda'\n  elif x == 4:\n    return '🍦 Ice Cream'\n  elif x == 5:\n    return '🍪 Cookie'\n  else:\n    return \"invalid option\"\n\ndef welcome():\n  print('Welcome to Sonnyboy\\'s Diner!')\n  print('Here\\'s the menu:')\n  print('1. 🍔 Cheeseburger')\n  print('2. 🍟 Fries')\n  print('3. 🥤 Soda')\n  print('4. 🍦 Ice Cream')\n  print('5. 🍪 Cookie')\n\nwelcome()\n\noption = int(input('What would you like to order? '))\nprint(get_item(option))\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/6-functions/33_drive_thru.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "def\\s+get_item\\s*\\(",
+        "Define `get_item(x)` to return a menu item."
+      ],
+      "2": [
+        "def\\s+welcome\\s*\\(",
+        "Define `welcome()` to display the menu."
+      ],
+      "3": [
+        "input\\s*\\(",
+        "Ask the user which item number they would like to order!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": "functions",
+    "badgeImage": "/images/badges/python/functions.png",
+    "badgeMessage": "D.R.Y. champion! You can now organize and reuse code with custom Python functions.",
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"33. Drive-Thru\" />\n\n## Functions Review\n\nYou made it to the end of the Functions chapter! Quick recap:\n\n- Define functions with `def name(params):`\n- Return values with `return`\n- Keep code modular and D.R.Y.\n\n## Instructions\n\nWhen you go to a drive-thru like McDonald's, you can order food using item numbers.\n\nCreate a **drive_thru.py** program with your favorite fast food menu:\n\n1. Define a `get_item(x)` function that takes an integer `x` and returns the item name (e.g. `1` → `'🍔 Cheeseburger'`, `2` → `'🍟 Fries'`, `3` → `'🥤 Soda'`, `4` → `'🍦 Ice Cream'`, `5` → `'🍪 Cookie'`).\n2. Define a `welcome()` function that prints the menu.\n3. Call `welcome()`, ask the user for their order with `int(input('What would you like to order? '))`, and print `get_item(option)`!\n\n<Hint>\nUse `if` / `elif` / `else` inside `get_item(x)` to return each menu item string, then call `welcome()` and print `get_item(option)`.\n</Hint>"
+  },
+  "34-restaurants": {
+    "slug": "34-restaurants",
+    "index": 33,
+    "title": "34. Restaurants",
+    "challengeNameWithoutIndex": "restaurants",
+    "chapterName": "classes-and-objects",
+    "chapterDisplayName": "Classes & Objects",
+    "chapterIndex": 6,
+    "xP": 15,
+    "filenames": [
+      "restaurants.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "restaurants.py",
+        "code": "# Restaurants 🍽️ \n# Codédex\n\nclass Restaurant:\n  name = ''\n  category = ''\n  rating = 0.0\n  delivery = True\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/7-classes-objects/34_restaurants.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "class\\s+Restaurant\\s*:",
+        "Define `class Restaurant:`."
+      ],
+      "2": [
+        "name\\s*=|category\\s*=|rating\\s*=|delivery\\s*=",
+        "Include attributes `name`, `category`, `rating`, and `delivery`."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"34. Restaurants\" />\n\n## Classes & Objects\n\nIn Python, **Object-Oriented Programming (OOP)** lets us model real-world things using **classes** (blueprints) and **objects** (instances).\n\n```py\nclass Student:\n  student_id = 0\n  name = ''\n  year = 0\n  gpa = 0.0\n  enrolled = False\n```\n\n## Instructions\n\nSuppose we're building a food delivery app! Create a **restaurants.py** file with a `Restaurant` class that has the following attributes:\n\n- `name` of the type `str`\n- `category` of the type `str`\n- `rating` of the type `float`\n- `delivery` of the type `bool`\n\n<Hint>\n```py\nclass Restaurant:\n  name = ''\n  category = ''\n  rating = 0.0\n  delivery = False\n```\n</Hint>"
+  },
+  "35-bobs-burgers": {
+    "slug": "35-bobs-burgers",
+    "index": 34,
+    "title": "35. Bob's Burgers",
+    "challengeNameWithoutIndex": "bobs-burgers",
+    "chapterName": "classes-and-objects",
+    "chapterDisplayName": "Classes & Objects",
+    "chapterIndex": 6,
+    "xP": 15,
+    "filenames": [
+      "bobs_burgers.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "bobs_burgers.py",
+        "code": "# Bob's Burgers 🍔\n# Codédex\n\nclass Restaurant:\n  name = ''\n  type = ''\n  rating = 0.0\n  delivery = False\n\nbobs_burgers = Restaurant()\nbobs_burgers.name = 'Bob\\'s Burgers'\nbobs_burgers.type = 'American Diner'\nbobs_burgers.rating = 4.2\nbobs_burgers.delivery = False\n\nkatz_deli = Restaurant()\nkatz_deli.name = 'Katz\\'s Deli'\nkatz_deli.type = 'Kosher Deli'\nkatz_deli.rating = 4.5\nkatz_deli.delivery = True\n\nbaekjeong = Restaurant()\nbaekjeong.name = 'Baekjeong NYC'\nbaekjeong.type = 'Korean BBQ'\nbaekjeong.rating = 4.4\nbaekjeong.delivery = False\n\nprint(vars(bobs_burgers))\nprint(vars(katz_deli))\nprint(vars(baekjeong))"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/7-classes-objects/35_bobs_burgers.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "class\\s+Restaurant\\s*:",
+        "Keep your `class Restaurant:` definition."
+      ],
+      "2": [
+        "bobs_burgers\\s*=\\s*Restaurant\\s*\\(\\s*\\)",
+        "Create an object `bobs_burgers = Restaurant()`."
+      ],
+      "3": [
+        "print\\s*\\(\\s*vars\\s*\\(",
+        "Print `vars(bobs_burgers)` to inspect its attributes!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"35. Bob's Burgers\" />\n\n## Creating Objects\n\nOnce you have a class blueprint, you can create an **object** (instance) from it and set its attributes with dot notation (`.`):\n\n```py\npedro = Student()\npedro.name = 'Pedro'\npedro.gpa = 3.8\n\nprint(vars(pedro))\n```\n\nThe `vars()` function prints out all attributes of an object as a dictionary!\n\n## Instructions\n\nIn **bobs_burgers.py**, use your `Restaurant` class to create a `bobs_burgers` object:\n\n- `name`: `\"Bob's Burgers\"`\n- `category`: `'American Diner'`\n- `rating`: `4.7`\n- `delivery`: `False`\n\nCreate two more restaurants of your choice, then print `vars(bobs_burgers)` and the others!\n\n<Hint>\n```py\nbobs_burgers = Restaurant()\nbobs_burgers.name = \"Bob's Burgers\"\nbobs_burgers.category = 'American Diner'\nbobs_burgers.rating = 4.7\nbobs_burgers.delivery = False\n\nprint(vars(bobs_burgers))\n```\n</Hint>"
+  },
+  "36-favorite-cities": {
+    "slug": "36-favorite-cities",
+    "index": 35,
+    "title": "36. Favorite Cities",
+    "challengeNameWithoutIndex": "favorite-cities",
+    "chapterName": "classes-and-objects",
+    "chapterDisplayName": "Classes & Objects",
+    "chapterIndex": 6,
+    "xP": 15,
+    "filenames": [
+      "favorite_cities.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "favorite_cities.py",
+        "code": "# Favorite Cities 🏙️ \n# Codédex\n\nclass City:\n  def __init__(self, name, country, population, landmarks):\n    self.name = name\n    self.country = country\n    self.population = population\n    self.landmarks = landmarks\n\n\nnyc = City(\"New York City\", \"USA\", 8468000, [\"Statue of Liberty\", \"Brooklyn Bridge\", \"Apollo Theatre\"])\n\nshanghai = City(\"Shanghai\", \"China\", 26320000, [\"The Bund\", \"Jin Mao Tower\", \"Tianzifang\"])\n\nprint(vars(nyc))\nprint(vars(shanghai))\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/7-classes-objects/36_favorite_cities.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "class\\s+City\\s*:",
+        "Define `class City:`."
+      ],
+      "2": [
+        "def\\s+__init__\\s*\\(\\s*self",
+        "Define the `__init__(self, ...)` constructor method!"
+      ],
+      "3": [
+        "self\\.",
+        "Assign attributes onto `self` inside `__init__`."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"36. Favorite Cities\" />\n\n## The \\_\\_init\\_\\_() Method\n\nInstead of setting attributes one by one after creating an object, we can use the special `__init__()` method to initialize attributes right when the object is created:\n\n```py\nclass Student:\n  def __init__(self, name, year, gpa, enrolled):\n    self.name = name\n    self.year = year\n    self.gpa = gpa\n    self.enrolled = enrolled\n\ndaniel = Student('Daniel Li', 10, 4.0, True)\n```\n\nNotice `self` always comes first in class methods — it refers to the current object instance!\n\n## Instructions\n\nCreate a **favorite_cities.py** program with a `City` class using `__init__(self, name, country, population, landmarks)`:\n\n1. Create two `City` objects (e.g., your hometown and a city you want to visit).\n2. Print `vars()` for each city!\n\n<Hint>\n```py\nclass City:\n  def __init__(self, name, country, population, landmarks):\n    self.name = name\n    self.country = country\n    self.population = population\n    self.landmarks = landmarks\n\nnyc = City(\"New York City\", \"USA\", 8468000, [\"Statue of Liberty\", \"Brooklyn Bridge\"])\nprint(vars(nyc))\n```\n</Hint>"
+  },
+  "37-bank-accounts": {
+    "slug": "37-bank-accounts",
+    "index": 36,
+    "title": "37. Bank Accounts",
+    "challengeNameWithoutIndex": "bank-accounts",
+    "chapterName": "classes-and-objects",
+    "chapterDisplayName": "Classes & Objects",
+    "chapterIndex": 6,
+    "xP": 15,
+    "filenames": [
+      "bank_accounts.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "bank_accounts.py",
+        "code": "# Bank Accounts 🏦\n# Codédex\n\nclass BankAccount:\n  def __init__(self, first_name, last_name, account_id, account_type, pin, balance):\n    self.first_name = first_name\n    self.last_name = last_name\n    self.account_id = account_id\n    self.account_type = account_type\n    self.pin = pin\n    self.balance = balance\n  \n  def deposit(self, amount):\n    self.balance = self.balance + amount\n    return self.balance\n\n  def withdraw(self, amount):\n    self.balance = self.balance - amount\n    return self.balance\n\n  def display_balance(self):\n    print(f\"${self.balance}\")\n\nchecking_account = BankAccount(\"Jane\", \"Doe\", 13243546, \"checking\", 0000, 250.00)\n\nchecking_account.deposit(100)\n\nchecking_account.display_balance()\n\nchecking_account.withdraw(50)\n\nchecking_account.display_balance()\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/7-classes-objects/37_bank_accounts.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "class\\s+BankAccount\\s*:",
+        "Define `class BankAccount:`."
+      ],
+      "2": [
+        "def\\s+deposit\\s*\\(\\s*self",
+        "Define a `.deposit(self, amount)` method."
+      ],
+      "3": [
+        "def\\s+withdraw\\s*\\(\\s*self|def\\s+display_balance\\s*\\(\\s*self",
+        "Define `.withdraw(self, amount)` and `.display_balance(self)` methods."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"37. Bank Accounts\" />\n\n## Object Methods\n\nClasses can also define **methods** — functions attached to an object that act on its `self` data:\n\n```py\nclass Student:\n  def __init__(self, name, year):\n    self.name = name\n    self.year = year\n\n  def display_info(self):\n    print(f'The student {self.name} is in year {self.year}!')\n```\n\n## Instructions\n\nLet's simulate a bank account in **bank_accounts.py**!\n\n1. Define a `BankAccount` class with `__init__(self, first_name, last_name, account_id, account_type, pin, balance)`.\n2. Add three methods:\n   - `deposit(self, amount)` — adds `amount` to `self.balance` and returns the new balance.\n   - `withdraw(self, amount)` — subtracts `amount` from `self.balance` and returns the amount withdrawn.\n   - `display_balance(self)` — prints the current balance.\n3. Create a `BankAccount` object, deposit `96`, withdraw `25`, and call `display_balance()`!\n\n<Hint>\nRemember to pass `self` as the first parameter of every method and update `self.balance`!\n</Hint>"
+  },
+  "38-pokedex": {
+    "slug": "38-pokedex",
+    "index": 37,
+    "title": "38. Pokédex",
+    "challengeNameWithoutIndex": "pokedex",
+    "chapterName": "classes-and-objects",
+    "chapterDisplayName": "Classes & Objects",
+    "chapterIndex": 6,
+    "xP": 20,
+    "filenames": [
+      "pokedex.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "pokedex.py",
+        "code": "# Pokédex 📟\n# Codédex\n\n# Class definition\nclass Pokemon:\n  def __init__(self, entry, name, types, description, is_caught):\n    self.entry = entry\n    self.name = name\n    self.types = types\n    self.description = description\n    self.is_caught = is_caught\n\n  def speak(self):\n    print(self.name + ', ' + self.name + '!')\n  \n  def display_details(self):\n    print('Entry Number: ' + str(self.entry))\n    print('Name: ' + self.name)\n\n    if len(self.types) == 1:\n      print('Type: ' + self.types[0])\n    else:\n      print('Type: ' + self.types[0] + '/' + self.types[1])\n    \n    print('Description: ' + self.description)\n\n    if self.is_caught:\n      print(self.name + ' has already been caught!')\n    else:\n      print(self.name + ' hasn\\'t been caught yet.')\n\n# Pokémon objects\npikachu = Pokemon(25, 'Pikachu', ['Electric'], 'It has small electric sacs on both its cheeks. If threatened, it looses electric charges from the sacs.', True)\ncharizard = Pokemon(6, 'Charizard', ['Fire', 'Flying'], 'It spits fire that is hot enough to melt boulders. It may cause forest fires by blowing flames.', False)\ngyarados = Pokemon(130, 'Gyarados', ['Water', 'Flying'], 'It has an extremely aggressive nature. The HYPER BEAM it shoots from its mouth totally incinerates all targets.', False)\n\npikachu.speak()\ncharizard.speak()\ngyarados.speak()"
+      },
+      {
+        "name": "38_pokedex_2.py",
+        "code": "# Pokédex 📟\n# Codédex\n\n# Class definition\nclass Pokemon:\n  def __init__(self, entry, name, types, description, level, region, is_caught):\n    self.entry = entry\n    self.name = name\n    self.types = types\n    self.description = description\n    self.level = level\n    self.region = region\n    self.is_caught = is_caught\n\n  def speak(self):\n    print(self.name + ', ' + self.name + '!')\n  \n  def display_details(self):\n    print('Entry Number: ' + str(self.entry))\n    print('Name: ' + self.name)\n\n    if len(self.types) == 1:\n      print('Type: ' + self.types[0])\n    else:\n      print('Type: ' + self.types[0] + '/' + self.types[1])\n    \n    print('Lv. ' + str(self.level))\n    print('Region: ' + self.region)\n    print('Description: ' + self.description)\n\n    if self.is_caught:\n      print(self.name + ' has already been caught!')\n    else:\n      print(self.name + ' hasn\\'t been caught yet.')\n\n# Pokémon objects\npikachu = Pokemon(25, 'Pikachu', ['Electric'], 'It has small electric sacs on both its cheeks. If threatened, it looses electric charges from the sacs.', 25, 'Kanto', True)\ncharizard = Pokemon(6, 'Charizard', ['Fire', 'Flying'], 'It spits fire that is hot enough to melt boulders. It may cause forest fires by blowing flames.', 36, 'Kanto', False)\ngyarados = Pokemon(130, 'Gyarados', ['Water', 'Flying'], 'It has an extremely aggressive nature. The HYPER BEAM it shoots from its mouth totally incinerates all targets.', 57, 'Kanto', False)\n\npikachu.speak()\ncharizard.speak()\ngyarados.speak()"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/7-classes-objects/38_pokedex_1.py",
+      "https://github.com/codedex-io/python-101/blob/main/7-classes-objects/38_pokedex_2.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "class\\s+Pokemon\\s*:",
+        "Define `class Pokemon:`."
+      ],
+      "2": [
+        "def\\s+speak\\s*\\(",
+        "Define a `.speak(self)` method."
+      ],
+      "3": [
+        "def\\s+display_details\\s*\\(",
+        "Define a `.display_details(self)` method."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": "classes-and-objects",
+    "badgeImage": "/images/badges/python/classes-and-objects.png",
+    "badgeMessage": "Yay! Now you can craft blueprints for your digital world and summon objects out of thin air.",
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"38. Pokédex\" />\n\n## Classes & Objects Review\n\nSince 1996, the Pokémon video game franchise has delighted players around the world with **Pokédex** entries for hundreds of creatures.\n\n## Instructions\n\nCreate a **pokedex.py** program with a `Pokemon` class:\n\n1. `__init__(self, entry, name, types, description, is_caught)`\n2. `speak(self)` — prints the Pokémon's sound (e.g., `Pikachu, Pikachu!`).\n3. `display_details(self)` — prints its entry number, name, type(s), description, and whether it has been caught.\n\nCreate 3 `Pokemon` objects and call `.speak()` and `.display_details()` on them!\n\n<Hint>\nUse `self.entry`, `self.name`, `self.types`, `self.description`, and `self.is_caught`. Check `len(self.types)` or `', '.join(self.types)` when printing types!\n</Hint>"
+  },
+  "39-slot-machine": {
+    "slug": "39-slot-machine",
+    "index": 38,
+    "title": "39. Slot Machine",
+    "challengeNameWithoutIndex": "slot-machine",
+    "chapterName": "modules",
+    "chapterDisplayName": "Modules",
+    "chapterIndex": 7,
+    "xP": 15,
+    "filenames": [
+      "slot_machine.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "slot_machine.py",
+        "code": "# Slot Machine 🎰\n# Codédex\n\nimport random\n\nsymbols = [\n  '🍒',\n  '🍇',\n  '🍉',\n  '7️⃣'\n]\n\nresults = random.choices(symbols, k=3)\nprint(f'{results[0]} | {results[1]} | {results[2]}')\n\nif (results[0] == '7️⃣' and results[1] == '7️⃣' and results[2] == '7️⃣'):\n print('Jackpot! 💰')\nelse:\n print('Thanks for playing!')\n"
+      },
+      {
+        "name": "39_slot_machine_2.py",
+        "code": "# Slot Machine 🎰\n# Codédex\n\nimport random\n\nsymbols = [\n  '🍒',\n  '🍇',\n  '🍉',\n  '7️⃣'\n]\n\ndef play():\n\n  for i in range(1, 51):    \n    results = random.choices(symbols, k=3)\n    print(f'{results[0]} | {results[1]} | {results[2]}')\n    win = results[0] == '7️⃣' and results[1] == '7️⃣' and results[2] == '7️⃣'\n\n    if win:\n      print('Jackpot!!! 💰')\n      break\n    else:\n      results = random.choices(symbols, k=3)\n\nanswer = ''\nwhile answer.upper() != 'N':\n  play()\n  answer = input('Keep playing? (Y/N) ')\n\nprint('Thanks for playing!')"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/8-modules/39_slot_machine_1.py",
+      "https://github.com/codedex-io/python-101/blob/main/8-modules/39_slot_machine_2.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "import\\s+random",
+        "Import the `random` module."
+      ],
+      "2": [
+        "random\\.choices\\s*\\(",
+        "Use `random.choices(symbols, k=3)` to spin 3 symbols!"
+      ],
+      "3": [
+        "Jackpot",
+        "Print `'Jackpot! 💰'` when all three symbols are `'7️⃣'`."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"39. Slot Machine\" />\n\n## Modules\n\nA **module** is a Python file containing variables, functions, and classes that you can reuse with `import`.\n\nPython's standard library includes `random`, `math`, `datetime`, and many more:\n\n```py\nimport random\n\ndice = [1, 2, 3, 4, 5, 6]\nprint(random.choices(dice, k=3))\n```\n\n## Instructions\n\nA slot machine has 3 reels that spin and land on symbols. Create a **slot_machine.py** program:\n\n1. Create a `symbols` list: `['🍒', '🍇', '🍉', '7️⃣']`.\n2. Use `random.choices(symbols, k=3)` to pick 3 random symbols into `results`.\n3. Print them separated by `|` (e.g., `🍒 | 🍇 | 7️⃣`).\n4. If all three items are `'7️⃣'`, print `'Jackpot! 💰'`; otherwise print `'Thanks for playing!'`.\n\n**Bonus:** Wrap it in a `play()` function and loop while the user wants to keep playing!\n\n<Hint>\n```py\nimport random\n\nsymbols = ['🍒', '🍇', '🍉', '7️⃣']\nresults = random.choices(symbols, k=3)\nprint(f'{results[0]} | {results[1]} | {results[2]}')\n\nif results[0] == '7️⃣' and results[1] == '7️⃣' and results[2] == '7️⃣':\n  print('Jackpot! 💰')\nelse:\n  print('Thanks for playing!')\n```\n</Hint>"
+  },
+  "40-solar-system": {
+    "slug": "40-solar-system",
+    "index": 39,
+    "title": "40. Solar System",
+    "challengeNameWithoutIndex": "solar-system",
+    "chapterName": "modules",
+    "chapterDisplayName": "Modules",
+    "chapterIndex": 7,
+    "xP": 15,
+    "filenames": [
+      "solar_system.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "solar_system.py",
+        "code": "# Solar System 🪐\n# Codédex\n\nfrom math import pi; from random import choice as ch\n\nplanets = [\n 'Mercury',\n 'Venus',\n 'Earth',\n 'Mars',\n 'Saturn'\n]\n\nrandom_planet = ch(planets)\nradius = 0\n\nif random_planet == 'Mercury':\n  radius = 2440\nelif random_planet == 'Venus':\n  radius = 6052\nelif random_planet == 'Earth':\n  radius = 6371\nelif random_planet == 'Mars':\n  radius = 3390\nelif random_planet == 'Saturn':\n  radius = 58232\nelse:\n  print('Oops! An error occurred.')\n\nplanet_area = 4 * pi * radius * radius\n\nprint(f'Area of {random_planet}: {planet_area} sq mi')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/8-modules/40_solar_system.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "from\\s+math\\s+import\\s+pi",
+        "Import `pi` using `from math import pi`."
+      ],
+      "2": [
+        "from\\s+random\\s+import\\s+choice\\s+as\\s+ch",
+        "Import `choice as ch` using `from random import choice as ch`."
+      ],
+      "3": [
+        "4\\s*\\*\\s*pi\\s*\\*",
+        "Calculate the surface area `4 * pi * r ** 2`!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"40. Solar System\" />\n\n## from ... import ... as ...\n\nYou can import only the exact items you need from a module, and even rename them with `as`:\n\n```py\nfrom math import pi\nfrom random import choice as ch\n```\n\n## Instructions\n\nLet's calculate the surface area of a random planet in **solar_system.py**!\n\n1. `from math import pi` and `from random import choice as ch`.\n2. Create `planets = ['Mercury', 'Venus', 'Earth', 'Mars', 'Saturn']` and pick `random_planet = ch(planets)`.\n3. Set `r` (radius in km) based on the chosen planet:\n   - Mercury: `2440`, Venus: `6052`, Earth: `6371`, Mars: `3390`, Saturn: `58232`.\n4. Calculate `area = 4 * pi * r ** 2` and print the planet name and area!\n\n<Hint>\nUse `if` / `elif` / `else` to assign `r`, then compute `4 * pi * r ** 2` and print it.\n</Hint>"
+  },
+  "41-countdown": {
+    "slug": "41-countdown",
+    "index": 40,
+    "title": "41. Countdown",
+    "challengeNameWithoutIndex": "countdown",
+    "chapterName": "modules",
+    "chapterDisplayName": "Modules",
+    "chapterIndex": 7,
+    "xP": 15,
+    "filenames": [
+      "bday_messages.py",
+      "main.py"
+    ],
+    "editorFiles": [
+      {
+        "bday_messages.py": "# Write code below 💖\n\nimport random\n\nbday_messages = [\n  'Hope you have a very Happy Birthday! 🎈',\n  \"It's your special day – get out there and celebrate! 🎉\",\n  'You were born and the world got better – everybody wins! Happy Birthday! 🥳',\n  'Have lots of fun on your special day! 🎂',\n  'Another year of you going around the sun! 🌞'\n]\n\n"
+      },
+      {
+        "main.py": "# Write code below 💖\n\nimport datetime, bday_messages\n\n"
+      }
+    ],
+    "solutionFiles": [
+      {
+        "name": "bday_messages.py",
+        "code": "# Countdown 🎂\n# Codédex\n\nimport random\n\nbday_messages = [\n  'Hope you have a very Happy Birthday! 🎈',\n  'It\\'s your special day – get out there and celebrate! 🎉',\n  'You were born and the world got better – everybody wins! Happy Birthday! 🥳',\n  'Have lots of fun on your special day! 🎂',\n  'Another year of you going around the sun! 🌞'\n]\n\nrandom_message = random.choice(bday_messages)"
+      },
+      {
+        "name": "main.py",
+        "code": "# Countdown 🎂\n# Codédex\n\nimport datetime, bday_messages\n\ntoday = datetime.date.today()\n\nmy_next_birthday = datetime.date(2023, 4, 5)\n\ndays_away = my_next_birthday - today\n\nif my_next_birthday == today:\n  print(bday_messages.random_message)\nelse:\n  print(f'My next birthday is {days_away.days} days away!')\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/8-modules/41_bday_messages.py",
+      "https://github.com/codedex-io/python-101/blob/main/8-modules/41_main.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "datetime",
+        "Use `datetime.date.today()` and `datetime.date(...)` in `main.py`."
+      ],
+      "2": [
+        "bday_messages",
+        "Import `bday_messages` in `main.py` and use `bday_messages.random_message`."
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"41. Countdown\" />\n\n## Your Own Modules\n\nNotice there are **two file tabs** in the code editor: **bday_messages.py** and **main.py**!\n\nAny `.py` file in the same folder can be imported as a module by another Python file!\n\n```py\nimport datetime\ntoday = datetime.date.today()\n```\n\n## Instructions\n\nLet's count down the days until your next birthday!\n\n1. In **bday_messages.py**, create a `random_message` variable using `random.choice(bday_messages)`.\n2. In **main.py**, import `datetime` and `bday_messages`.\n3. Set `today = datetime.date.today()` and `next_birthday = datetime.date(2027, 4, 5)` (your next birthday!).\n4. Calculate `days_away = next_birthday - today`.\n5. If `today == next_birthday`, print `bday_messages.random_message`; else print `f'My next birthday is {days_away.days} days away!'`.\n\n<Hint>\nIn **bday_messages.py**, add `random_message = random.choice(bday_messages)` at the bottom. Then switch to **main.py** and run it!\n</Hint>"
+  },
+  "42-forty-two": {
+    "slug": "42-forty-two",
+    "index": 41,
+    "title": "42. Forty Two",
+    "challengeNameWithoutIndex": "forty-two",
+    "chapterName": "modules",
+    "chapterDisplayName": "Modules",
+    "chapterIndex": 7,
+    "xP": 15,
+    "filenames": [
+      "wiki.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "wiki.py",
+        "code": "# Forty Two 4️⃣2️⃣\n# Codédex\n\nimport wikipedia\n\nprint(wikipedia.search('Philosophy of life'))"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/8-modules/42_forty_two.py"
+    ],
+    "regexChecks": {
+      "1": [
+        "import\\s+wikipedia",
+        "Import the `wikipedia` package (`import wikipedia`)."
+      ],
+      "2": [
+        "wikipedia\\.summary|wikipedia\\.search",
+        "Call `wikipedia.summary(...)` or `wikipedia.search(...)` and print it!"
+      ]
+    },
+    "skipCodeEval": false,
+    "hasCodeEval": true,
+    "footerFor": "exercises",
+    "newBadge": null,
+    "badgeImage": null,
+    "badgeMessage": null,
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"42. Forty Two\" />\n\n## Third-Party Packages\n\nBeyond Python's standard library, developers share over 500,000 open-source packages on **PyPI** (the Python Package Index), installed with `pip install <package>`.\n\nOne fun package is `wikipedia`, which lets you search and summarize Wikipedia articles right from Python!\n\n```py\nimport wikipedia\n\nprint(wikipedia.summary('Python (programming language)'))\n```\n\n## Instructions\n\nCreate a **wiki.py** program that imports `wikipedia` and searches for or summarizes a topic you're curious about (like `'Philosophy of life'` or `'Galaxy'`), then prints the result!\n\n<Hint>\n```py\nimport wikipedia\n\nprint(wikipedia.search('Philosophy of life'))\n```\n</Hint>"
+  },
+  "43-zen-of-python": {
+    "slug": "43-zen-of-python",
+    "index": 42,
+    "title": "43. Zen of Python",
+    "challengeNameWithoutIndex": "zen-of-python",
+    "chapterName": "modules",
+    "chapterDisplayName": "Modules",
+    "chapterIndex": 7,
+    "xP": 15,
+    "filenames": [
+      "zen.py"
+    ],
+    "editorFiles": null,
+    "solutionFiles": [
+      {
+        "name": "zen.py",
+        "code": "# The Zen of Python 📜\n# Codédex\n\nimport this\n\n\"\"\"\nBeautiful is better than ugly.\nExplicit is better than implicit.\nSimple is better than complex.\nComplex is better than complicated.\nFlat is better than nested.\nSparse is better than dense.\nReadability counts.\nSpecial cases aren't special enough to break the rules.\nAlthough practicality beats purity.\nErrors should never pass silently.\nUnless explicitly silenced.\nIn the face of ambiguity, refuse the temptation to guess.\nThere should be one-- and preferably only one --obvious way to do it.\nAlthough that way may not be obvious at first unless you're Dutch.\nNow is better than never.\nAlthough never is often better than *right* now.\nIf the implementation is hard to explain, it's a bad idea.\nIf the implementation is easy to explain, it may be a good idea.\nNamespaces are one honking great idea -- let's do more of those!\n\"\"\"\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/8-modules/43_zen.py"
+    ],
+    "regexChecks": null,
+    "skipCodeEval": true,
+    "hasCodeEval": false,
+    "footerFor": "exercises",
+    "newBadge": "modules",
+    "badgeImage": "/images/badges/python/modules.png",
+    "badgeMessage": "You completed The Legend of Python! Time to build your Final Project and celebrate.",
+    "badgeLink": null,
+    "videoTutorial": "",
+    "markdown": "<PythonTypeWriter text=\"43. Zen of Python\" />\n\n## Congratulations!\n\nYou made it to the very last exercise of **The Legend of Python**! 🎉\n\nRun a secret Python Easter egg by importing `this`:\n\n```py\nimport this\n```\n\nTim Peters wrote **The Zen of Python** — 19 guiding aphorisms for writing clean, readable Python code:\n\n- *Beautiful is better than ugly.*\n- *Explicit is better than implicit.*\n- *Simple is better than complex.*\n- *Readability counts.*\n\n## Instructions\n\nIn **zen.py**, write `import this` and click **Run** to reveal The Zen of Python in the terminal, then click **Mark complete** to claim your Modules badge!\n\n<Hint>\nJust type:\n```py\nimport this\n```\nand hit **Run**!\n</Hint>"
+  },
+  "final-project": {
+    "slug": "final-project",
+    "index": 43,
+    "title": "Final Project",
+    "challengeNameWithoutIndex": "final-project",
+    "chapterName": "final-project",
+    "chapterDisplayName": "Final Project",
+    "chapterIndex": 8,
+    "xP": 25,
+    "filenames": [
+      "area_calculator.py"
+    ],
+    "solutionFiles": [
+      {
+        "name": "area_calculator.py",
+        "code": "# Area Calculator 📐\n# Codédex Final Project\n\nimport math\n\nprint(\"==================\")\nprint(\"Area Calculator 📐\")\nprint(\"==================\")\nprint(\"1) Triangle\")\nprint(\"2) Rectangle\")\nprint(\"3) Square\")\nprint(\"4) Circle\")\nprint(\"5) Quit\")\n\nshape = int(input(\"Which shape: \"))\n\nif shape == 1:\n  base = float(input(\"Base: \"))\n  height = float(input(\"Height: \"))\n  print(\"The area is\", 0.5 * base * height)\nelif shape == 2:\n  length = float(input(\"Length: \"))\n  width = float(input(\"Width: \"))\n  print(\"The area is\", length * width)\nelif shape == 3:\n  side = float(input(\"Side: \"))\n  print(\"The area is\", side ** 2)\nelif shape == 4:\n  radius = float(input(\"Radius: \"))\n  print(\"The area is\", math.pi * radius ** 2)\nelse:\n  print(\"Goodbye!\")\n"
+      }
+    ],
+    "solutionUrls": [
+      "https://github.com/codedex-io/python-101/blob/main/projects.md"
+    ],
+    "skipCodeEval": true,
+    "hasCodeEval": false,
+    "footerFor": "final-project",
+    "newBadge": "final-project",
+    "badgeImage": "/images/badges/goldenCourseBadges/python.png",
+    "badgeMessage": "You completed The Legend of Python and built your Final Project! Incredible work!",
+    "badgeLink": "https://x.com/intent/post?text=I+just+completed+The+Legend+of+Python+on+Codédex!",
+    "markdown": "<PythonTypeWriter text=\"Final Project\" />\n\n## Build Your Python Project!\n\nCongratulations on completing all 8 chapters of **The Legend of Python**! Now it's time to put everything you've learned — variables, control flow, loops, lists, functions, classes, and modules — into a real Python program.\n\nHere are a few classic terminal project ideas from Codédex:\n\n1. **📐 Area Calculator** — Compute the area of a Triangle, Rectangle, Square, or Circle from user input.\n2. **🪨 Rock Paper Scissors** — Play against the computer using `random.randint(1, 3)` and `if`/`elif`/`else`.\n3. **⚔️ Text-Based Adventure** — Build an interactive story with choices, health points, and inventory.\n4. **🎰 Terminal Blackjack / Word Guess** — Use loops, lists, and functions to build a mini-game.\n\n## Instructions\n\nWrite your Python project in the editor on the right, test it in the **Terminal**, and click **Mark complete** when you're ready to wrap up the course!\n\n<Hint>\nStart with a simple menu loop using `input()` and `if`/`elif`/`else`, or try the Area Calculator starter:\n\n```py\nimport math\n\nprint(\"1) Triangle  2) Rectangle  3) Square  4) Circle\")\nchoice = int(input(\"Pick a shape: \"))\n```\n</Hint>"
+  }
+}
